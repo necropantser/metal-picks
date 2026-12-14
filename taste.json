@@ -14,7 +14,8 @@
     "Noctule",
     "Maceration",
     "Astriferous",
-    "Nordjevel"
+    "Nordjevel",
+    "Voidspire"
   ],
   "genres": {
     "black metal": 3,
@@ -109,7 +110,7 @@
     "Gilead Media",
     "Brilliant Emperor"
   ],
-  "llm_taste_summary": "Underground black metal, death metal and metallic hardcore. Recent favourites: Vielburner, Carnation, Firtan, Terrestrial Hospice, Dreadnaught, Chahom, Judiciary, Gravecrawler, Boötes Void, Werewolves, Noctule, Maceration, Astriferous, Nordjevel. Prefers lesser-known artists over legacy acts (no Judas Priest/Motörhead/Sabbath-type picks). Not into power metal, symphonic, stoner/psych rock or prog rock.",
+  "llm_taste_summary": "Underground black metal, death metal and metallic hardcore. Recent favourites: Vielburner, Carnation, Firtan, Terrestrial Hospice, Dreadnaught, Chahom, Judiciary, Gravecrawler, Boötes Void, Werewolves, Noctule, Maceration, Astriferous, Nordjevel, Voidspire. Prefers lesser-known artists over legacy acts (no Judas Priest/Motörhead/Sabbath-type picks). Not into power metal, symphonic, stoner/psych rock or prog rock.",
   "min_score": 4,
   "list_min_score": 4,
   "consensus_min_lists": 2,
