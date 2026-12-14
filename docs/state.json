@@ -739,6 +739,68 @@
     "trha",
     "turpitude"
    ]
+  },
+  "https://www.nocleansinging.com/?p=275320": {
+   "id": "https://www.nocleansinging.com/?p=275320",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  FLOATING — “LARVAL CROWN”",
+   "link": "https://www.nocleansinging.com/2026/12/14/an-ncs-premiere-floating-larval-crown/",
+   "ts": 1797267459.0,
+   "score": 4.0,
+   "why": [
+    "No Clean Singing baseline (+4)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.nocleansinging.com/?p=275194": {
+   "id": "https://www.nocleansinging.com/?p=275194",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  SKAGOS — “THE FISSURE KNOWS THE NAME”",
+   "link": "https://www.nocleansinging.com/2026/12/11/an-ncs-premiere-skagos-the-fissure-knows-the-name/",
+   "ts": 1797004669.0,
+   "score": 5.5,
+   "why": [
+    "No Clean Singing baseline (+4)",
+    "black metal in text (+1.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.nocleansinging.com/?p=275188": {
+   "id": "https://www.nocleansinging.com/?p=275188",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS VIDEO PREMIERE:  VEIL PIERCER — “PLAGUE”",
+   "link": "https://www.nocleansinging.com/2026/12/11/an-ncs-video-premiere-veil-piercer-plague/",
+   "ts": 1797001073.0,
+   "score": 4.0,
+   "why": [
+    "No Clean Singing baseline (+4)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.nocleansinging.com/?p=275122": {
+   "id": "https://www.nocleansinging.com/?p=275122",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS VIDEO PREMIERE:  TRIVAX — “UNDER THE SHADOW OF THE SWORD”",
+   "link": "https://www.nocleansinging.com/2026/12/10/an-ncs-video-premiere-trivax-under-the-shadow-of-the-sword/",
+   "ts": 1796914507.0,
+   "score": 5.0,
+   "why": [
+    "No Clean Singing baseline (+4)",
+    "Osmose label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
   }
  },
  "lists": {
