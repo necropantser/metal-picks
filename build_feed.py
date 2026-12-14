@@ -105,7 +105,7 @@ def band_album(item):
     m = re.match(r"\s*(.+?)\s+[–—-]\s+(.+?)\s+review\s*$", t, re.I)          # AMG / Last Rites
     if m:
         return m.group(1).strip(), m.group(2).strip()
-    m = re.search(r":\s*([^:]+?),\s*[\"“](.+?)[\"”]", t)                      # NCS premieres
+    m = re.search(r":\s*([^:]+?)\s*[,—–-]\s*[\"“](.+?)[\"”]", t)                      # NCS premieres
     if m:
         return m.group(1).strip().title(), m.group(2).strip().title()
     return None, None
