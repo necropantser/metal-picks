@@ -1,0 +1,52 @@
+{
+  "_about": "Your taste profile. Edit freely: weights are added to an album's score when the word/phrase shows up in a review's tags (full weight) or text (half weight).",
+
+  "liked_artists": [
+    "Vielburner", "Carnation", "Firtan", "Terrestrial Hospice", "Dreadnaught",
+    "Chahom", "Judiciary", "Gravecrawler", "Boötes Void", "Werewolves",
+    "Noctule", "Maceration", "Astriferous"
+  ],
+
+  "genres": {
+    "black metal": 3, "raw black metal": 3, "atmospheric black metal": 2,
+    "melodic black metal": 2, "black/heavy metal": 3, "blackened": 2,
+    "death metal": 3, "old school death metal": 3, "osdm": 3,
+    "blackened death metal": 3, "war metal": 2, "cavernous": 2,
+    "death/doom": 2, "death-doom": 2, "dissonant": 1, "technical death metal": 1,
+    "thrash": 1.5, "blackened thrash": 2.5, "speed metal": 2, "heavy metal": 0.5,
+    "metallic hardcore": 3, "hardcore": 2, "crossover": 2, "crust": 2,
+    "d-beat": 2, "grind": 1.5, "grindcore": 1.5, "deathgrind": 2,
+    "sludge": 1, "doom": 1, "underground": 1, "demo": 1
+  },
+
+  "avoid_terms": {
+    "power metal": -4, "symphonic": -3, "hard rock": -3, "aor": -3,
+    "glam": -3, "stoner rock": -2, "psychedelic rock": -2, "progressive rock": -2,
+    "nu metal": -3, "pop": -2, "folk metal": -1, "gothic metal": -1,
+    "deathcore": -1, "post-rock": -1
+  },
+
+  "avoid_artists": [
+    "Judas Priest", "Motörhead", "Black Sabbath", "Ozzy Osbourne", "Iron Maiden",
+    "Metallica", "Slayer", "Megadeth"
+  ],
+
+  "good_labels": [
+    "Dark Descent", "Me Saco Un Ojo", "Profound Lore", "20 Buck Spin",
+    "Iron Bonehead", "Nuclear War Now", "Invictus", "Transcending Obscurity",
+    "Personal Records", "Debemur Morti", "Les Acteurs de l'Ombre", "Vendetta",
+    "Dying Victims", "Hells Headbangers", "Sepulchral Voice", "Osmose",
+    "Terratur Possessions", "Caligari", "Blood Harvest", "Unspeakable Axe",
+    "Carbonized", "Chaos Records", "Closed Casket", "Flatspot", "Triple B",
+    "Pure Noise", "Translation Loss", "Season of Mist", "Prosthetic",
+    "Gilead Media", "Brilliant Emperor"
+  ],
+
+  "llm_taste_summary": "Underground black metal, death metal and metallic hardcore. Recent favourites: Vielburner, Carnation, Firtan, Terrestrial Hospice, Dreadnaught, Chahom, Judiciary, Gravecrawler, Boötes Void, Werewolves, Noctule, Maceration, Astriferous. Prefers lesser-known artists over legacy acts (no Judas Priest/Motörhead/Sabbath-type picks). Not into power metal, symphonic, stoner/psych rock or prog rock.",
+
+  "min_score": 5,
+  "list_min_score": 5,
+  "consensus_min_lists": 2,
+  "keep_days": 120,
+  "max_items": 80
+}
