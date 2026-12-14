@@ -38,6 +38,9 @@ LIST_TITLE = re.compile(r"\b(best of|top \d+|year in review|favou?rites|albums o
 LIST_CATS = {"listmania", "best of lists", "lists", "year end lists", "year-end lists",
              "best of", "top lists"}
 REVIEW_CATS = {"reviews", "review", "album reviews", "albums"}
+TRACK_TITLE = re.compile(r"\b(premiere|new (song|track|single|video)|first (song|track|single)|"
+                         r"single|streams?|debuts?)\b", re.I)
+TRACK_CATS = {"premieres", "debuts", "streams", "new music", "new songs", "tracks", "videos"}
 GENERIC_CATS = {"metal", "not metal", "news", "new stuff", "open swim", "features",
                 "opinion", "premieres", "interviews", "profiles", "audio things",
                 "daily heresy", "random fucking music", "metal news", "self released",
@@ -92,6 +95,8 @@ def kind(item):
         return "list"
     if re.search(r"\breview\b", item["title"], re.I) or cats & REVIEW_CATS:
         return "review"
+    if TRACK_TITLE.search(item["title"]) or cats & TRACK_CATS:
+        return "track"
     return "other"
 
 
@@ -260,7 +265,7 @@ def build(items, taste, state):
             fresh.append(rec)
 
     # Optional Claude pass on new reviews that are close to the bar
-    llm_rerank([r for r in fresh if r["kind"] == "review" and r["score"] >= taste["min_score"] - 3], taste)
+    llm_rerank([r for r in fresh if r["kind"] in ("review", "track") and r["score"] >= taste["min_score"] - 3], taste)
 
     for r in fresh:
         r.pop("raw", None); r.pop("cats", None)
@@ -280,7 +285,7 @@ def build(items, taste, state):
 
     # list-mention boost for reviews
     for r in state["items"].values():
-        if r["kind"] == "review" and r.get("band"):
+        if r["kind"] in ("review", "track") and r.get("band"):
             n = len(mentions.get(norm(r["band"]), {}).get("lists", []))
             r["list_hits"] = n
 
@@ -302,13 +307,17 @@ def build(items, taste, state):
             extra += f"<p><b>Claude:</b> {html.escape(r['llm_why'])} ({r['llm']:g}/10)</p>"
         if r.get("list_hits"):
             extra += f"<p>Also on {r['list_hits']} year-end list(s).</p>"
-        if r["kind"] == "review":
+        if r["kind"] in ("review", "track"):
             label = f"{r['band']} – {r['album']}" if r.get("band") else r["title"]
             q = f"{r['band']} {r['album']}" if r.get("band") else r["title"]
             body = (f"<p><b>{html.escape(label)}</b> — reviewed by {html.escape(r['source'])}"
                     + (f", rated {r['rating']}/5" if r.get("rating") else "") + f". Match score {eff:g}.</p>"
+                    if r["kind"] == "review" else
+                    f"<p><b>{html.escape(label)}</b>: new track premiered on {html.escape(r['source'])}. Match score {eff:g}.</p>")
+            body += (
                     f"{extra}<p>Why:</p><ul>{reasons}</ul><p>{search_links(q)}</p>")
-            ft = f"{label} [{r['source']}]"
+            ft = (f"🎵 {label} [{r['source']} premiere]" if r["kind"] == "track"
+                  else f"{label} [{r['source']}]")
         else:
             bands = r.get("bands", [])[:40]
             body = (f"<p>Year-end list from {html.escape(r['source'])} that leans your way (score {eff:g}).</p>"
