@@ -3,6 +3,8 @@ name: Build metal picks feed
 on:
   schedule:
     - cron: "17 11 * * *"   # daily, ~6am Eastern
+  push:
+    paths: ["taste.json", "build_feed.py"]   # rebuild when taste changes
   workflow_dispatch: {}      # manual "Run workflow" button
 
 permissions:

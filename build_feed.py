@@ -134,12 +134,18 @@ def band_tags(item, taste):
 
 
 # ---------------------------------------------------------------- scoring
-def score(item, taste):
+def score(item, taste, is_list=False):
     cats = norm(" | ".join(item["cats"]))
     text = norm(item["title"] + " " + strip_html(item["raw"])[:6000])
     s, why = 0.0, []
 
-    for term, w in {**taste["genres"], **taste["avoid_terms"]}.items():
+    base = taste.get("source_baseline", {}).get(item["source"], 0)
+    if base and not is_list:
+        s += base; why.append(f"{item['source']} baseline ({base:+g})")
+
+    # Lists mention everything in passing, so only reward matches there
+    terms = dict(taste["genres"]) if is_list else {**taste["genres"], **taste["avoid_terms"]}
+    for term, w in terms.items():
         if has(term, cats):
             s += w; why.append(f"{term} ({w:+g})")
         elif has(term, text):
@@ -241,7 +247,7 @@ def build(items, taste, state):
         k = kind(it)
         if k == "other":
             continue
-        s, why, rating = score(it, taste)
+        s, why, rating = score(it, taste, is_list=(k == "list"))
         band, album = band_album(it)
         rec = {"id": it["guid"], "kind": k, "source": it["source"], "title": it["title"],
                "link": it["link"], "ts": ts(it["date"]), "score": s, "why": why,
