@@ -70,8 +70,19 @@ def fetch(url):
         return r.read()
 
 
+def clean_xml(raw):
+    """Repair common feed breakage: control characters and bare ampersands."""
+    t = raw.decode("utf-8", errors="replace")
+    t = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", t)
+    t = re.sub(r"&(?!(?:[a-zA-Z][a-zA-Z0-9]*|#\d+|#x[0-9a-fA-F]+);)", "&amp;", t)
+    return t.encode("utf-8")
+
+
 def parse_feed(raw, source):
-    root = ET.fromstring(raw)
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        root = ET.fromstring(clean_xml(raw))
     out = []
     for it in root.iter("item"):
         g = lambda tag: (it.findtext(tag) or "").strip()
@@ -171,8 +182,10 @@ def score(item, taste, is_list=False):
 
     band, album = band_album(item)
     tag_only = {norm(n) for n in taste.get("list_watch_tag_only", [])}
+    title_n = norm(item["title"])
     for a in taste["liked_artists"]:
-        if band and norm(a) == norm(band):
+        if (band and norm(a) == norm(band)) or (not band and title_n.startswith(norm(a))):
+            s += 4; why.append(f"new release from {a}, a band you like (+4)")
             continue
         if has(a, cats):
             s += 3; why.append(f"compared to {a} (+3)")
