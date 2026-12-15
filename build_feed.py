@@ -138,6 +138,19 @@ def band_tags(item, taste):
     return out
 
 
+# ---------------------------------------------------------------- must-include lists
+def list_watch_hits(item, taste):
+    """Watched bands named on a list. Names that are ordinary words only count as tags."""
+    cats = norm(" | ".join(item["cats"]))
+    text = norm(item["title"] + " " + strip_html(item["raw"]))
+    tag_only = {norm(n) for n in taste.get("list_watch_tag_only", [])}
+    hits = []
+    for name in taste.get("list_watch_bands", []):
+        if has(name, cats) or (norm(name) not in tag_only and has(name, text)):
+            hits.append(name)
+    return hits
+
+
 # ---------------------------------------------------------------- scoring
 def score(item, taste, is_list=False):
     cats = norm(" | ".join(item["cats"]))
@@ -259,6 +272,7 @@ def build(items, taste, state):
                "band": band, "album": album, "rating": rating, "cats": it["cats"], "raw": it["raw"]}
         if k == "list":
             rec["bands"] = band_tags(it, taste)
+            rec["watch"] = list_watch_hits(it, taste)
             state["lists"][it["guid"]] = {"title": it["title"], "source": it["source"], "link": it["link"],
                                           "score": s, "bands": rec["bands"], "ts": rec["ts"]}
         if it["guid"] not in state["items"]:
@@ -299,7 +313,8 @@ def build(items, taste, state):
     for r in state["items"].values():
         eff = r["score"] + 1.5 * min(r.get("list_hits", 0), 3)
         bar = taste["list_min_score"] if r["kind"] == "list" else taste["min_score"]
-        if eff < bar:
+        watch = r.get("watch") or []
+        if eff < bar and not watch:
             continue
         reasons = "".join(f"<li>{html.escape(w)}</li>" for w in r["why"][:8])
         extra = ""
@@ -320,9 +335,12 @@ def build(items, taste, state):
                   else f"{label} [{r['source']}]")
         else:
             bands = r.get("bands", [])[:40]
-            body = (f"<p>Year-end list from {html.escape(r['source'])} that leans your way (score {eff:g}).</p>"
+            body = ((f"<p><b>Includes bands you follow:</b> {html.escape(', '.join(watch))}</p>" if watch else "")
+                    + f"<p>Year-end list from {html.escape(r['source'])} (score {eff:g}).</p>"
                     f"<ul>{reasons}</ul><p>Bands on it: {html.escape(', '.join(bands))}</p>")
             ft = f"📋 {r['title']} [{r['source']}]"
+            if watch:
+                ft += " — features " + ", ".join(watch[:4]) + (f" +{len(watch)-4}" if len(watch) > 4 else "")
         entries.append({**r, "feed_title": ft, "html": body, "eff": eff})
 
     if consensus:

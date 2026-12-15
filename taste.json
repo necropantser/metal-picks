@@ -1,11 +1,11 @@
 {
   "_about": "Your taste profile. Edit freely: weights are added to an album's score when the word/phrase shows up in a review's tags (full weight) or text (half weight).",
   "liked_artists": [
-    "Vielburner",
+    "Veilburner",
     "Carnation",
     "Firtan",
     "Terrestrial Hospice",
-    "Dreadnaught",
+    "Dreadnought",
     "Chahom",
     "Judiciary",
     "Gravecrawler",
@@ -110,7 +110,7 @@
     "Gilead Media",
     "Brilliant Emperor"
   ],
-  "llm_taste_summary": "Underground black metal, death metal and metallic hardcore. Recent favourites: Vielburner, Carnation, Firtan, Terrestrial Hospice, Dreadnaught, Chahom, Judiciary, Gravecrawler, Boötes Void, Werewolves, Noctule, Maceration, Astriferous, Nordjevel, Voidspire. Prefers lesser-known artists over legacy acts (no Judas Priest/Motörhead/Sabbath-type picks). Not into power metal, symphonic, stoner/psych rock or prog rock.",
+  "llm_taste_summary": "Underground black metal, death metal and metallic hardcore. Recent favourites: Veilburner, Carnation, Firtan, Terrestrial Hospice, Dreadnought, Chahom, Judiciary, Gravecrawler, Boötes Void, Werewolves, Noctule, Maceration, Astriferous, Nordjevel, Voidspire. Prefers lesser-known artists over legacy acts (no Judas Priest/Motörhead/Sabbath-type picks). Not into power metal, symphonic, stoner/psych rock or prog rock.",
   "min_score": 4,
   "list_min_score": 4,
   "consensus_min_lists": 2,
@@ -118,5 +118,30 @@
   "max_items": 80,
   "source_baseline": {
     "No Clean Singing": 4
-  }
+  },
+  "list_watch_bands": [
+    "Yoth Iria",
+    "Anagnorisis",
+    "Assumption",
+    "Besotten",
+    "Bestotten",
+    "Carnation",
+    "Chahom",
+    "Chants",
+    "Cursebinder",
+    "Dreadnought",
+    "Firtan",
+    "Hulder",
+    "Mother of Graves",
+    "Profanation",
+    "The Holeum",
+    "Ruins of Beverast",
+    "Veilburner",
+    "Venomous Echoes"
+  ],
+  "list_watch_tag_only": [
+    "Assumption",
+    "Chants",
+    "Profanation"
+  ]
 }
