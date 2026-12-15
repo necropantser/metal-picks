@@ -170,12 +170,13 @@ def score(item, taste, is_list=False):
             s += w / 2; why.append(f"{term} in text ({w/2:+g})")
 
     band, album = band_album(item)
+    tag_only = {norm(n) for n in taste.get("list_watch_tag_only", [])}
     for a in taste["liked_artists"]:
         if band and norm(a) == norm(band):
             continue
         if has(a, cats):
             s += 3; why.append(f"compared to {a} (+3)")
-        elif has(a, text):
+        elif norm(a) not in tag_only and has(a, text):
             s += 2; why.append(f"mentions {a} (+2)")
     for a in taste["avoid_artists"]:
         if band and norm(a) == norm(band):
