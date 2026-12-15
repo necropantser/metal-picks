@@ -371,13 +371,27 @@ def main():
             name, path = a.split("=", 1)
             items += parse_feed(open(path, "rb").read(), name)
     else:
+        days = int(os.environ.get("BACKFILL_DAYS") or 0)
+        cutoff = time.time() - days * 86400
         for name, url in SOURCES:
-            try:
-                got = parse_feed(fetch(url), name)
-                print(f"{name}: {len(got)} items")
-                items += got
-            except Exception as e:
-                print(f"{name}: FAILED {e}", file=sys.stderr)
+            got = []
+            for page in range(1, 120 if days else 2):
+                try:
+                    batch = parse_feed(fetch(url if page == 1 else f"{url}?paged={page}"), name)
+                except Exception as e:
+                    if page == 1:
+                        print(f"{name}: FAILED {e}", file=sys.stderr)
+                    break  # WordPress returns 404 past the last page
+                if not batch:
+                    break
+                got += batch
+                if not days or min(ts(b["date"]) for b in batch) < cutoff:
+                    break
+                time.sleep(1.5)  # be polite to the sites
+            if days:
+                got = [g for g in got if ts(g["date"]) >= cutoff]
+            print(f"{name}: {len(got)} items" + (f" (back {days} days, {page} pages)" if days else ""))
+            items += got
     entries = build(items, taste, state)
     with open(STATE, "w") as f:
         json.dump(state, f, indent=1, ensure_ascii=False)

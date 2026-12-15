@@ -5,7 +5,11 @@ on:
     - cron: "17 11 * * *"   # daily, ~6am Eastern
   push:
     paths: ["taste.json", "build_feed.py"]   # rebuild when taste changes
-  workflow_dispatch: {}      # manual "Run workflow" button
+  workflow_dispatch:
+    inputs:
+      backfill_days:
+        description: "Also read older posts going back this many days (0 = normal run)"
+        default: "0"      # manual "Run workflow" button
 
 permissions:
   contents: write
@@ -21,6 +25,7 @@ jobs:
       - name: Build feed
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional
+          BACKFILL_DAYS: ${{ github.event.inputs.backfill_days }}
         run: python build_feed.py
       - name: Commit feed
         run: |

@@ -127,7 +127,7 @@
   "list_min_score": 4,
   "consensus_min_lists": 2,
   "keep_days": 120,
-  "max_items": 80,
+  "max_items": 250,
   "source_baseline": {
     "No Clean Singing": 4
   },
