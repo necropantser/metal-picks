@@ -1854,7 +1854,7 @@
    "band": "Artificial Brain",
    "album": "Antillia",
    "rating": 3.5,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://www.angrymetalguy.com/?p=248511": {
    "id": "https://www.angrymetalguy.com/?p=248511",
@@ -3208,7 +3208,7 @@
    "band": "Spirit Possession",
    "album": "Cathedral Speech",
    "rating": 3.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=245565": {
    "id": "https://www.angrymetalguy.com/?p=245565",
@@ -3869,7 +3869,7 @@
    "band": "Krallice",
    "album": "Scour Order",
    "rating": 3.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=244705": {
    "id": "https://www.angrymetalguy.com/?p=244705",
@@ -5955,7 +5955,7 @@
    "band": "Replicant",
    "album": "Menacing Void",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.nocleansinging.com/?p=272614": {
    "id": "https://www.nocleansinging.com/?p=272614",
@@ -6071,7 +6071,7 @@
    "band": "Elitist",
    "album": "To Unsee, To Untether",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.nocleansinging.com/?p=272531": {
    "id": "https://www.nocleansinging.com/?p=272531",
@@ -6859,7 +6859,7 @@
    "band": "Deliquesce",
    "album": "(Dis)harmony",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61538": {
    "id": "https://yourlastrites.com/?p=61538",
@@ -6873,7 +6873,7 @@
    "band": "Rhynn",
    "album": "King Of Nothing",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61581": {
    "id": "https://yourlastrites.com/?p=61581",
@@ -6962,7 +6962,7 @@
    "band": "Artificial Brain",
    "album": "Antillia",
    "rating": null,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://yourlastrites.com/?p=61469": {
    "id": "https://yourlastrites.com/?p=61469",
@@ -7191,7 +7191,7 @@
    "band": "Godflesh",
    "album": "Decay",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61272": {
    "id": "https://yourlastrites.com/?p=61272",
@@ -7251,7 +7251,7 @@
    "band": "Mutation",
    "album": "Esoteric Order Of Debauchery",
    "rating": null,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://yourlastrites.com/?p=61218": {
    "id": "https://yourlastrites.com/?p=61218",
@@ -7271,7 +7271,7 @@
    "band": "Dissimulator",
    "album": "Artifice Dissolves",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61223": {
    "id": "https://yourlastrites.com/?p=61223",
@@ -8696,6 +8696,183 @@
    "band": null,
    "album": null,
    "rating": null
+  },
+  "https://www.angrymetalguy.com/?p=252114": {
+   "id": "https://www.angrymetalguy.com/?p=252114",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Knife – Into Your Nightmare Review",
+   "link": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+   "ts": 1797350993.0,
+   "score": 10.0,
+   "why": [
+    "black metal (+3)",
+    "blackened in text (+1)",
+    "thrash (+1.5)",
+    "speed metal (+2)",
+    "crust (+2)",
+    "AMG 3.0/5 (+0.5)"
+   ],
+   "band": "Knife",
+   "album": "Into Your Nightmare",
+   "rating": 3.0,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275342": {
+   "id": "https://www.nocleansinging.com/?p=275342",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS VIDEO PREMIERE:  OWLS WOODS GRAVES — “SWAMPTHRONE”",
+   "link": "https://www.nocleansinging.com/2026/12/15/an-ncs-video-premiere-owls-woods-graves-swampthrone/",
+   "ts": 1797353717.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Owls Woods Graves",
+   "album": "Swampthrone",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275349": {
+   "id": "https://www.nocleansinging.com/?p=275349",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  CHAOS MOTION — “HYPNOTIC DISORDER APOTHEOSIS”",
+   "link": "https://www.nocleansinging.com/2026/12/15/an-ncs-premiere-chaos-motion-hypnotic-disorder-apotheosis/",
+   "ts": 1797350191.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Chaos Motion",
+   "album": "Hypnotic Disorder Apotheosis",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275103": {
+   "id": "https://www.nocleansinging.com/?p=275103",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  GONZO’S TOP 20",
+   "link": "https://www.nocleansinging.com/2026/12/15/listmania-2026-gonzos-top-20/",
+   "ts": 1797346622.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Gonzo"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=61784": {
+   "id": "https://yourlastrites.com/?p=61784",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Zach Duvall: A Beastly Feast",
+   "link": "https://yourlastrites.com/2026/12/16/best-of-2026-zach-duvall-a-beastly-feast/",
+   "ts": 1797418800.0,
+   "score": 10.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "blackened in text (+1)",
+    "death metal in text (+1.5)",
+    "osdm in text (+1.5)",
+    "thrash in text (+0.75)",
+    "blackened thrash in text (+1.25)",
+    "compared to Ruins of Beverast (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Belexum",
+    "Deliquesce",
+    "Desert Collider",
+    "Dimhav",
+    "Dissimulator",
+    "Ectovoid",
+    "Elitist",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Immolation",
+    "Krallice",
+    "Lividus",
+    "Miscreance",
+    "Mors Verum",
+    "Mutation",
+    "Neurosis",
+    "Replicant",
+    "Rhynn",
+    "Sigh",
+    "Spirit Possession",
+    "Subserviency",
+    "The Ruins of Beverast",
+    "Triosphere"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://ninecircles.co/?p=137780": {
+   "id": "https://ninecircles.co/?p=137780",
+   "kind": "review",
+   "source": "Nine Circles",
+   "title": "Review: Void Sector Zero – Dead Space Enigma",
+   "link": "https://ninecircles.co/2026/12/15/review-void-sector-zero-dead-space-enigma/",
+   "ts": 1797350400.0,
+   "score": 2.5,
+   "why": [
+    "death metal in text (+1.5)",
+    "technical death metal in text (+0.5)",
+    "thrash (+1.5)",
+    "power metal in text (-2)",
+    "Season of Mist label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.invisibleoranges.com/?p=64972": {
+   "id": "https://www.invisibleoranges.com/?p=64972",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "KAOS_agent’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/kaos_agents-top-albums-of-2026/",
+   "ts": 1797344249.0,
+   "score": 8.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "heavy metal in text (+0.25)",
+    "hardcore in text (+1)",
+    "crossover in text (+1)",
+    "crust in text (+1)",
+    "grind in text (+0.75)",
+    "demo in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "astral alchemy",
+    "diabolus mecum semperterne!",
+    "flykt",
+    "forsman",
+    "hexenaltar",
+    "otras",
+    "riverflame",
+    "scimitar",
+    "silver wings",
+    "skulld"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -9237,6 +9414,70 @@
     "wolves in the throne room"
    ],
    "ts": 1796745600.0
+  },
+  "https://www.nocleansinging.com/?p=275103": {
+   "title": "LISTMANIA 2026:  GONZO’S TOP 20",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/15/listmania-2026-gonzos-top-20/",
+   "score": 0.0,
+   "bands": [
+    "Gonzo"
+   ],
+   "ts": 1797346622.0
+  },
+  "https://yourlastrites.com/?p=61784": {
+   "title": "Best Of 2026 – Zach Duvall: A Beastly Feast",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/16/best-of-2026-zach-duvall-a-beastly-feast/",
+   "score": 10.5,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Belexum",
+    "Deliquesce",
+    "Desert Collider",
+    "Dimhav",
+    "Dissimulator",
+    "Ectovoid",
+    "Elitist",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Immolation",
+    "Krallice",
+    "Lividus",
+    "Miscreance",
+    "Mors Verum",
+    "Mutation",
+    "Neurosis",
+    "Replicant",
+    "Rhynn",
+    "Sigh",
+    "Spirit Possession",
+    "Subserviency",
+    "The Ruins of Beverast",
+    "Triosphere"
+   ],
+   "ts": 1797418800.0
+  },
+  "https://www.invisibleoranges.com/?p=64972": {
+   "title": "KAOS_agent’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/kaos_agents-top-albums-of-2026/",
+   "score": 8.2,
+   "bands": [
+    "astral alchemy",
+    "diabolus mecum semperterne!",
+    "flykt",
+    "forsman",
+    "hexenaltar",
+    "otras",
+    "riverflame",
+    "scimitar",
+    "silver wings",
+    "skulld"
+   ],
+   "ts": 1797344249.0
   }
  }
 }
