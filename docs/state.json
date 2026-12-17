@@ -1,1 +1,1335 @@
-{"items":{},"lists":{}}
+{
+ "items": {
+  "https://www.angrymetalguy.com/?p=250595": {
+   "id": "https://www.angrymetalguy.com/?p=250595",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Szivilizs – Totätänzer Review",
+   "link": "https://www.angrymetalguy.com/szivilizs-totatanzer-review/",
+   "ts": 1797441535.0,
+   "score": 9.5,
+   "why": [
+    "black metal (+3)",
+    "raw black metal (+3)",
+    "atmospheric black metal (+2)",
+    "symphonic in text (-1.5)",
+    "AMG 4.0/5 (+3)"
+   ],
+   "band": "Szivilizs",
+   "album": "Totätänzer",
+   "rating": 4.0,
+   "list_hits": 0
+  },
+  "https://www.angrymetalguy.com/?p=251113": {
+   "id": "https://www.angrymetalguy.com/?p=251113",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Desolus – Dwellers of the Twilight Void [Things You Might Have Missed 2026]",
+   "link": "https://www.angrymetalguy.com/desolus-dwellers-of-the-twilight-void-things-you-might-have-missed-2026/",
+   "ts": 1797424866.0,
+   "score": 3.0,
+   "why": [
+    "thrash (+1.5)",
+    "underground in text (+0.5)",
+    "Hells Headbangers label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.angrymetalguy.com/?p=252114": {
+   "id": "https://www.angrymetalguy.com/?p=252114",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Knife – Into Your Nightmare Review",
+   "link": "https://www.angrymetalguy.com/knife-into-your-nightmare-review/",
+   "ts": 1797350993.0,
+   "score": 10.0,
+   "why": [
+    "black metal (+3)",
+    "blackened in text (+1)",
+    "thrash (+1.5)",
+    "speed metal (+2)",
+    "crust (+2)",
+    "AMG 3.0/5 (+0.5)"
+   ],
+   "band": "Knife",
+   "album": "Into Your Nightmare",
+   "rating": 3.0,
+   "list_hits": 0
+  },
+  "https://www.angrymetalguy.com/?p=251956": {
+   "id": "https://www.angrymetalguy.com/?p=251956",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Infant Annihilator – The Somnial Plunge into Cyclic Ebullition  Review",
+   "link": "https://www.angrymetalguy.com/infant-annihilator-the-somnial-plunge-into-cyclic-ebullition-review/",
+   "ts": 1797280397.0,
+   "score": 2.5,
+   "why": [
+    "blackened in text (+1)",
+    "symphonic in text (-1.5)",
+    "deathcore (-1)",
+    "AMG 4.5/5 (+4)"
+   ],
+   "band": "Infant Annihilator",
+   "album": "The Somnial Plunge into Cyclic Ebullition",
+   "rating": 4.5,
+   "list_hits": 0
+  },
+  "https://www.angrymetalguy.com/?p=251945": {
+   "id": "https://www.angrymetalguy.com/?p=251945",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Aether Realm – Season of Bloodshed Review",
+   "link": "https://www.angrymetalguy.com/aether-realm-season-of-bloodshed-review/",
+   "ts": 1797267914.0,
+   "score": 2.5,
+   "why": [
+    "death metal (+3)",
+    "symphonic in text (-1.5)",
+    "folk metal (-1)",
+    "AMG 3.5/5 (+2)"
+   ],
+   "band": "Aether Realm",
+   "album": "Season of Bloodshed",
+   "rating": 3.5,
+   "list_hits": 0
+  },
+  "https://www.angrymetalguy.com/?p=250042": {
+   "id": "https://www.angrymetalguy.com/?p=250042",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Contrarian – Escaping Depravity Review",
+   "link": "https://www.angrymetalguy.com/contrarian-escaping-depravity-review/",
+   "ts": 1797022286.0,
+   "score": 4.5,
+   "why": [
+    "death metal (+3)",
+    "technical death metal (+1)",
+    "AMG 3.0/5 (+0.5)"
+   ],
+   "band": "Contrarian",
+   "album": "Escaping Depravity",
+   "rating": 3.0,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275374": {
+   "id": "https://www.nocleansinging.com/?p=275374",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "AN NCS ALBUM PREMIERE (AND A REVIEW):  MORBIDITY — “CEMETERY ONSLAUGHT”",
+   "link": "https://www.nocleansinging.com/2026/12/16/an-ncs-album-premiere-and-a-review-morbidity-cemetery-onslaught/",
+   "ts": 1797439870.0,
+   "score": 3.5,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "death metal in text (+1.5)"
+   ],
+   "band": "Morbidity",
+   "album": "Cemetery Onslaught",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275342": {
+   "id": "https://www.nocleansinging.com/?p=275342",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS VIDEO PREMIERE:  OWLS WOODS GRAVES — “SWAMPTHRONE”",
+   "link": "https://www.nocleansinging.com/2026/12/15/an-ncs-video-premiere-owls-woods-graves-swampthrone/",
+   "ts": 1797353717.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Owls Woods Graves",
+   "album": "Swampthrone",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275349": {
+   "id": "https://www.nocleansinging.com/?p=275349",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  CHAOS MOTION — “HYPNOTIC DISORDER APOTHEOSIS”",
+   "link": "https://www.nocleansinging.com/2026/12/15/an-ncs-premiere-chaos-motion-hypnotic-disorder-apotheosis/",
+   "ts": 1797350191.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Chaos Motion",
+   "album": "Hypnotic Disorder Apotheosis",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275103": {
+   "id": "https://www.nocleansinging.com/?p=275103",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  GONZO’S TOP 20",
+   "link": "https://www.nocleansinging.com/2026/12/15/listmania-2026-gonzos-top-20/",
+   "ts": 1797346622.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Gonzo"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275320": {
+   "id": "https://www.nocleansinging.com/?p=275320",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  FLOATING — “LARVAL CROWN”",
+   "link": "https://www.nocleansinging.com/2026/12/14/an-ncs-premiere-floating-larval-crown/",
+   "ts": 1797267459.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Floating",
+   "album": "Larval Crown",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=274758": {
+   "id": "https://www.nocleansinging.com/?p=274758",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026: A YEAR-END LIST FROM TODD MANNING",
+   "link": "https://www.nocleansinging.com/2026/12/14/listmania-2026-a-year-end-list-from-todd-manning/",
+   "ts": 1797263770.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Todd Manning"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275170": {
+   "id": "https://www.nocleansinging.com/?p=275170",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026: STEREOGUM’S LIST OF THE 10 BEST METAL ALBUMS OF 2026",
+   "link": "https://www.nocleansinging.com/2026/12/14/listmania-2026-stereogums-list-of-the-10-best-metal-albums-of-2026/",
+   "ts": 1797260158.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Stereogum"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275288": {
+   "id": "https://www.nocleansinging.com/?p=275288",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "SHADES OF BLACK:  DORNEN, DZÖ-NGA, BURIAL OATH, LIMBES, PORONIEC, LESS THAN SHADOW",
+   "link": "https://www.nocleansinging.com/2026/12/13/shades-of-black-dornen-dzo-nga-burial-oath-limbes-poroniec-less-then-shadow/",
+   "ts": 1797189471.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://yourlastrites.com/?p=61784": {
+   "id": "https://yourlastrites.com/?p=61784",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Zach Duvall: A Beastly Feast",
+   "link": "https://yourlastrites.com/2026/12/16/best-of-2026-zach-duvall-a-beastly-feast/",
+   "ts": 1797418800.0,
+   "score": 10.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "blackened in text (+1)",
+    "death metal in text (+1.5)",
+    "osdm in text (+1.5)",
+    "thrash in text (+0.75)",
+    "blackened thrash in text (+1.25)",
+    "compared to Ruins of Beverast (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Belexum",
+    "Deliquesce",
+    "Desert Collider",
+    "Dimhav",
+    "Dissimulator",
+    "Ectovoid",
+    "Elitist",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Immolation",
+    "Krallice",
+    "Lividus",
+    "Miscreance",
+    "Mors Verum",
+    "Mutation",
+    "Neurosis",
+    "Replicant",
+    "Rhynn",
+    "Sigh",
+    "Spirit Possession",
+    "Subserviency",
+    "The Ruins of Beverast",
+    "Triosphere"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://yourlastrites.com/?p=61847": {
+   "id": "https://yourlastrites.com/?p=61847",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Captain: Brother, Can You Spare 10,000,000 Dimes?",
+   "link": "https://yourlastrites.com/2026/12/14/best-of-2026-captain-brother-can-you-spare-10000000-dime/",
+   "ts": 1797246053.0,
+   "score": 0.2,
+   "why": [
+    "heavy metal in text (+0.25)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Abul Mogard",
+    "Advent Horizon",
+    "Ana Roxanne",
+    "And Also The Trees",
+    "Armand Hammer",
+    "Ben Seretan",
+    "Bill Frisell",
+    "Billy Childs",
+    "Cruel Force",
+    "Desecation",
+    "Dimhav",
+    "Dohnavur",
+    "EFfluence",
+    "Fake Dust",
+    "Forsaker Of The Throne",
+    "Funebrarum",
+    "Iommi",
+    "Jack Gardiner",
+    "James Brandon Lewis",
+    "John Thayer",
+    "Josh Johnson",
+    "Kerrigan",
+    "KMRU",
+    "Leenalchi",
+    "Lex Legion",
+    "Lumsk",
+    "Neurosis",
+    "Plainer",
+    "Quicksand",
+    "Rafael Anton Irisarri",
+    "Rhynn",
+    "Snorri Hallgrimsson",
+    "Snowcuffs",
+    "Soft Vein",
+    "Suzanne Ciani",
+    "The Keening",
+    "The Womack Sisters",
+    "Theo Vandenhoff",
+    "Thy Legacy",
+    "Tigran Hamasyan",
+    "Trichomoniasis",
+    "Ultima Batalla",
+    "Völtage",
+    "Watcher",
+    "WUT",
+    "ZERO SUM",
+    "Zorn"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=61692": {
+   "id": "https://yourlastrites.com/?p=61692",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Last Rites Combined Staff Top 25",
+   "link": "https://yourlastrites.com/2026/12/11/best-of-2026-last-rites-combined-staff-top-25/",
+   "ts": 1796986814.0,
+   "score": 3.5,
+   "why": [
+    "doom in text (+0.5)",
+    "compared to Ruins of Beverast (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Desecation",
+    "Dimhav",
+    "Ectovoid",
+    "EFfluence",
+    "Egregore",
+    "Enslaved",
+    "Epitaphe",
+    "Fake Dust",
+    "Funebrarum",
+    "Godflesh",
+    "Gorrch",
+    "Great Falls",
+    "Hallas",
+    "Insomnium",
+    "Miscreance",
+    "Neurosis",
+    "Rhynn",
+    "Sigh",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Trichomoniasis",
+    "Triosphere",
+    "Ultima Batalla"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://yourlastrites.com/?p=61680": {
+   "id": "https://yourlastrites.com/?p=61680",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Top 10 EPs, Demos, & Splits",
+   "link": "https://yourlastrites.com/2026/12/09/best-of-2026-top-10-eps-demos-splits/",
+   "ts": 1796814033.0,
+   "score": 2.5,
+   "why": [
+    "death metal in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "demo in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Belexum",
+    "Casket Sealed Shut",
+    "Cobweb",
+    "Dangerous Thing",
+    "Deliquesce",
+    "Elitist",
+    "Genorbit",
+    "Mors Verum",
+    "Replicant",
+    "Subserviency",
+    "Sulfuric Cautery"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=61640": {
+   "id": "https://yourlastrites.com/?p=61640",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Our Album Art Favorites",
+   "link": "https://yourlastrites.com/2026/12/07/best-of-2026-our-album-art-favorites/",
+   "ts": 1796641236.0,
+   "score": 7.0,
+   "why": [
+    "thrash in text (+0.75)",
+    "heavy metal in text (+0.25)",
+    "compared to Dreadnought (+3)",
+    "compared to Besotten (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Besotten",
+    "Big Big Train",
+    "Dreadnought",
+    "Dysthymia",
+    "Gadget",
+    "Kraanerg",
+    "Nuclear Tomb",
+    "Papangu",
+    "Sallow Moth",
+    "Snorlax",
+    "Sykofant",
+    "the mosaic window",
+    "Trichomoniasis"
+   ],
+   "watch": [
+    "Besotten",
+    "Dreadnought"
+   ]
+  },
+  "https://yourlastrites.com/?p=61678": {
+   "id": "https://yourlastrites.com/?p=61678",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "We Have The Power – The Top 25 Power And Power-Related Albums Of 2026",
+   "link": "https://yourlastrites.com/2026/12/04/we-have-the-power-the-top-25-power-and-power-related-albums-of-2026/",
+   "ts": 1796382034.0,
+   "score": 1.5,
+   "why": [
+    "thrash (+1.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "We Have The Power",
+    "Alhambra",
+    "Alicia Cordisco",
+    "Anubis",
+    "Argion",
+    "Battleroar",
+    "Chaos Control",
+    "Dimhav",
+    "Dreamseeker",
+    "Epic",
+    "Finality",
+    "Galneryus",
+    "Godspear",
+    "Greyhawk",
+    "Icarus",
+    "Ilium",
+    "Ironflame",
+    "Jupiter",
+    "Lovebites",
+    "Power",
+    "Power Paladin",
+    "Prog Power",
+    "Progressive",
+    "Ristridi",
+    "Sacral Rage",
+    "SellSword",
+    "Thy Legacy",
+    "Triosphere",
+    "Triumpher",
+    "Unlucky Morpheus",
+    "Valcata",
+    "Vision Divine",
+    "Whirlwind"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=61660": {
+   "id": "https://yourlastrites.com/?p=61660",
+   "kind": "review",
+   "source": "Last Rites",
+   "title": "Casket Sealed Shut – The Strength Of Death Review",
+   "link": "https://yourlastrites.com/2026/12/02/casket-sealed-shut-the-strength-of-death-review/",
+   "ts": 1796209222.0,
+   "score": 3.5,
+   "why": [
+    "death metal (+3)",
+    "doom in text (+0.5)"
+   ],
+   "band": "Casket Sealed Shut",
+   "album": "The Strength Of Death",
+   "rating": null,
+   "list_hits": 1
+  },
+  "https://toiletovhell.com/?p=134950": {
+   "id": "https://toiletovhell.com/?p=134950",
+   "kind": "list",
+   "source": "Toilet ov Hell",
+   "title": "TOP ALBUMS OV 2026 W/ BROCK SAMSON & AARON!",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-brock-samson-aaron/",
+   "ts": 1797440447.0,
+   "score": 5.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "osdm in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Aaron",
+    "Brock Samson"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://toiletovhell.com/?p=134911": {
+   "id": "https://toiletovhell.com/?p=134911",
+   "kind": "list",
+   "source": "Toilet ov Hell",
+   "title": "TOP ALBUMS OV 2026 W/ MEGACHILES & GAGE!",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-megachiles-gage/",
+   "ts": 1797274764.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Gage",
+    "Megachiles"
+   ],
+   "watch": []
+  },
+  "https://toiletovhell.com/?p=134240": {
+   "id": "https://toiletovhell.com/?p=134240",
+   "kind": "review",
+   "source": "Toilet ov Hell",
+   "title": "For the Short Kings 2",
+   "link": "https://toiletovhell.com/for-the-short-kings-2/",
+   "ts": 1797008458.0,
+   "score": 8.8,
+   "why": [
+    "black metal in text (+1.5)",
+    "melodic black metal in text (+1)",
+    "blackened in text (+1)",
+    "death metal in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "grind in text (+0.75)",
+    "deathgrind in text (+1)",
+    "sludge in text (+0.5)",
+    "underground in text (+0.5)",
+    "demo in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://toiletovhell.com/?p=134775": {
+   "id": "https://toiletovhell.com/?p=134775",
+   "kind": "list",
+   "source": "Toilet ov Hell",
+   "title": "TOP ALBUMS OV 2026 W/ LOGAN ALAN & DIARY OF DOOM!",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-logan-alan-diary-of-doom/",
+   "ts": 1797005093.0,
+   "score": 7.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "sludge in text (+0.5)",
+    "doom (+1)",
+    "mentions Anagnorisis (+2)",
+    "20 Buck Spin label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Diary of Doom",
+    "Logan Alan"
+   ],
+   "watch": [
+    "Anagnorisis"
+   ]
+  },
+  "https://toiletovhell.com/?p=134760": {
+   "id": "https://toiletovhell.com/?p=134760",
+   "kind": "track",
+   "source": "Toilet ov Hell",
+   "title": "Premiere: Voidspire‘s “Sjelens Svikt”",
+   "link": "https://toiletovhell.com/premiere-voidspiress-sjelens-svikt134760-2/",
+   "ts": 1796914800.0,
+   "score": 12.0,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal (+3)",
+    "cavernous in text (+1)",
+    "death/doom (+2)",
+    "doom (+1)",
+    "underground in text (+0.5)",
+    "compared to Voidspire (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://ninecircles.co/?p=137780": {
+   "id": "https://ninecircles.co/?p=137780",
+   "kind": "review",
+   "source": "Nine Circles",
+   "title": "Review: Void Sector Zero – Dead Space Enigma",
+   "link": "https://ninecircles.co/2026/12/15/review-void-sector-zero-dead-space-enigma/",
+   "ts": 1797350400.0,
+   "score": 2.5,
+   "why": [
+    "death metal in text (+1.5)",
+    "technical death metal in text (+0.5)",
+    "thrash (+1.5)",
+    "power metal in text (-2)",
+    "Season of Mist label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.invisibleoranges.com/?p=64924": {
+   "id": "https://www.invisibleoranges.com/?p=64924",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Tom Campagna’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/tom-campagnas-top-albums-of-2026/",
+   "ts": 1797436745.0,
+   "score": 9.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "death-doom in text (+1)",
+    "dissonant in text (+0.5)",
+    "heavy metal in text (+0.25)",
+    "doom in text (+0.5)",
+    "compared to Mother of Graves (+3)",
+    "Dark Descent label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Chat Pile",
+    "exhumed",
+    "funebrarum",
+    "mother of graves",
+    "neurosis",
+    "snet",
+    "spirit possession",
+    "temple of void",
+    "warning",
+    "worm"
+   ],
+   "watch": [
+    "Mother of Graves"
+   ]
+  },
+  "https://www.invisibleoranges.com/?p=64972": {
+   "id": "https://www.invisibleoranges.com/?p=64972",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "KAOS_agent’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/kaos_agents-top-albums-of-2026/",
+   "ts": 1797344249.0,
+   "score": 11.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "heavy metal in text (+0.25)",
+    "hardcore in text (+1)",
+    "crossover in text (+1)",
+    "crust in text (+1)",
+    "grind in text (+0.75)",
+    "demo in text (+0.5)",
+    "compared to Skulld (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "astral alchemy",
+    "diabolus mecum semperterne!",
+    "flykt",
+    "forsman",
+    "hexenaltar",
+    "otras",
+    "riverflame",
+    "scimitar",
+    "silver wings",
+    "skulld"
+   ],
+   "watch": [
+    "Skulld"
+   ]
+  },
+  "https://www.invisibleoranges.com/?p=65003": {
+   "id": "https://www.invisibleoranges.com/?p=65003",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Aidan Sibley’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/aidan-sibleys-top-albums-of-2026/",
+   "ts": 1797257103.0,
+   "score": 2.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "hardcore in text (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "agonanist",
+    "bigbrave",
+    "eastwood",
+    "elder",
+    "kaatayra",
+    "neurosis",
+    "powerplant",
+    "saidan",
+    "Sex Prisoner",
+    "warning"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=64976": {
+   "id": "https://www.invisibleoranges.com/?p=64976",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Skot Thayer’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/skot-thayers-top-albums-of-2026/",
+   "ts": 1797174060.0,
+   "score": 4.8,
+   "why": [
+    "blackened in text (+1)",
+    "death metal in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "thrash in text (+0.75)",
+    "Profound Lore label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "artificial brain",
+    "cave sermon",
+    "Chat Pile",
+    "genghis tron",
+    "immolation",
+    "møl",
+    "netherwilds",
+    "the ocean",
+    "void sector zero"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=64937": {
+   "id": "https://www.invisibleoranges.com/?p=64937",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Caylen Darling’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/caylen-darlings-top-albums-of-2026/",
+   "ts": 1797090329.0,
+   "score": 5.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "melodic black metal in text (+1)",
+    "blackened in text (+1)",
+    "speed metal in text (+1)",
+    "Debemur Morti label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "atheosophia",
+    "cardinal",
+    "deceptor",
+    "fellwinter",
+    "forlorn citadel",
+    "illit",
+    "iron slaught",
+    "melancolie du dhampir",
+    "stormkeep",
+    "trolldom"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=65008": {
+   "id": "https://www.invisibleoranges.com/?p=65008",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Josh Rioux’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/josh-riouxs-top-albums-of-2026/",
+   "ts": 1796917394.0,
+   "score": 1.5,
+   "why": [
+    "black metal in text (+1.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "bekor qilish",
+    "converge",
+    "cryptic shift",
+    "dream unending",
+    "elder",
+    "enslaved",
+    "fucked up",
+    "piss",
+    "portrayal of guilt",
+    "the silver"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=65037": {
+   "id": "https://www.invisibleoranges.com/?p=65037",
+   "kind": "review",
+   "source": "Invisible Oranges",
+   "title": "The Magic in Lucerne Hammer’s “Spell of Rain” (Album Review)",
+   "link": "https://www.invisibleoranges.com/the-magic-in-lucerne-hammers-spell-of-rain-album-review/",
+   "ts": 1796839558.0,
+   "score": 4.5,
+   "why": [
+    "black metal (+3)",
+    "death metal in text (+1.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.invisibleoranges.com/?p=64959": {
+   "id": "https://www.invisibleoranges.com/?p=64959",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "William Pauper’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/william-paupers-top-albums-of-2026/",
+   "ts": 1796828000.0,
+   "score": 0.5,
+   "why": [
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "arcanist",
+    "elyvilon",
+    "erang",
+    "eternal champion",
+    "fief",
+    "haken",
+    "heritage",
+    "i was there",
+    "realmwalk",
+    "sellsword",
+    "space cadets",
+    "toni iommi",
+    "ulk"
+   ],
+   "watch": []
+  }
+ },
+ "lists": {
+  "https://www.nocleansinging.com/?p=275103": {
+   "title": "LISTMANIA 2026:  GONZO’S TOP 20",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/15/listmania-2026-gonzos-top-20/",
+   "score": 0.0,
+   "bands": [
+    "Gonzo"
+   ],
+   "ts": 1797346622.0
+  },
+  "https://www.nocleansinging.com/?p=274758": {
+   "title": "LISTMANIA 2026: A YEAR-END LIST FROM TODD MANNING",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/14/listmania-2026-a-year-end-list-from-todd-manning/",
+   "score": 0.0,
+   "bands": [
+    "Todd Manning"
+   ],
+   "ts": 1797263770.0
+  },
+  "https://www.nocleansinging.com/?p=275170": {
+   "title": "LISTMANIA 2026: STEREOGUM’S LIST OF THE 10 BEST METAL ALBUMS OF 2026",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/14/listmania-2026-stereogums-list-of-the-10-best-metal-albums-of-2026/",
+   "score": 0.0,
+   "bands": [
+    "Stereogum"
+   ],
+   "ts": 1797260158.0
+  },
+  "https://yourlastrites.com/?p=61784": {
+   "title": "Best Of 2026 – Zach Duvall: A Beastly Feast",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/16/best-of-2026-zach-duvall-a-beastly-feast/",
+   "score": 10.5,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Belexum",
+    "Deliquesce",
+    "Desert Collider",
+    "Dimhav",
+    "Dissimulator",
+    "Ectovoid",
+    "Elitist",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Immolation",
+    "Krallice",
+    "Lividus",
+    "Miscreance",
+    "Mors Verum",
+    "Mutation",
+    "Neurosis",
+    "Replicant",
+    "Rhynn",
+    "Sigh",
+    "Spirit Possession",
+    "Subserviency",
+    "The Ruins of Beverast",
+    "Triosphere"
+   ],
+   "ts": 1797418800.0
+  },
+  "https://yourlastrites.com/?p=61847": {
+   "title": "Best Of 2026 – Captain: Brother, Can You Spare 10,000,000 Dimes?",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/14/best-of-2026-captain-brother-can-you-spare-10000000-dime/",
+   "score": 0.2,
+   "bands": [
+    "Abul Mogard",
+    "Advent Horizon",
+    "Ana Roxanne",
+    "And Also The Trees",
+    "Armand Hammer",
+    "Ben Seretan",
+    "Bill Frisell",
+    "Billy Childs",
+    "Cruel Force",
+    "Desecation",
+    "Dimhav",
+    "Dohnavur",
+    "EFfluence",
+    "Fake Dust",
+    "Forsaker Of The Throne",
+    "Funebrarum",
+    "Iommi",
+    "Jack Gardiner",
+    "James Brandon Lewis",
+    "John Thayer",
+    "Josh Johnson",
+    "Kerrigan",
+    "KMRU",
+    "Leenalchi",
+    "Lex Legion",
+    "Lumsk",
+    "Neurosis",
+    "Plainer",
+    "Quicksand",
+    "Rafael Anton Irisarri",
+    "Rhynn",
+    "Snorri Hallgrimsson",
+    "Snowcuffs",
+    "Soft Vein",
+    "Suzanne Ciani",
+    "The Keening",
+    "The Womack Sisters",
+    "Theo Vandenhoff",
+    "Thy Legacy",
+    "Tigran Hamasyan",
+    "Trichomoniasis",
+    "Ultima Batalla",
+    "Völtage",
+    "Watcher",
+    "WUT",
+    "ZERO SUM",
+    "Zorn"
+   ],
+   "ts": 1797246053.0
+  },
+  "https://yourlastrites.com/?p=61692": {
+   "title": "Best Of 2026 – Last Rites Combined Staff Top 25",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/11/best-of-2026-last-rites-combined-staff-top-25/",
+   "score": 3.5,
+   "bands": [
+    "A Forest of Stars",
+    "Artificial Brain",
+    "Desecation",
+    "Dimhav",
+    "Ectovoid",
+    "EFfluence",
+    "Egregore",
+    "Enslaved",
+    "Epitaphe",
+    "Fake Dust",
+    "Funebrarum",
+    "Godflesh",
+    "Gorrch",
+    "Great Falls",
+    "Hallas",
+    "Insomnium",
+    "Miscreance",
+    "Neurosis",
+    "Rhynn",
+    "Sigh",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Trichomoniasis",
+    "Triosphere",
+    "Ultima Batalla"
+   ],
+   "ts": 1796986814.0
+  },
+  "https://yourlastrites.com/?p=61680": {
+   "title": "Best Of 2026 – Top 10 EPs, Demos, & Splits",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/09/best-of-2026-top-10-eps-demos-splits/",
+   "score": 2.5,
+   "bands": [
+    "Belexum",
+    "Casket Sealed Shut",
+    "Cobweb",
+    "Dangerous Thing",
+    "Deliquesce",
+    "Elitist",
+    "Genorbit",
+    "Mors Verum",
+    "Replicant",
+    "Subserviency",
+    "Sulfuric Cautery"
+   ],
+   "ts": 1796814033.0
+  },
+  "https://yourlastrites.com/?p=61640": {
+   "title": "Best Of 2026 – Our Album Art Favorites",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/07/best-of-2026-our-album-art-favorites/",
+   "score": 7.0,
+   "bands": [
+    "Besotten",
+    "Big Big Train",
+    "Dreadnought",
+    "Dysthymia",
+    "Gadget",
+    "Kraanerg",
+    "Nuclear Tomb",
+    "Papangu",
+    "Sallow Moth",
+    "Snorlax",
+    "Sykofant",
+    "the mosaic window",
+    "Trichomoniasis"
+   ],
+   "ts": 1796641236.0
+  },
+  "https://yourlastrites.com/?p=61678": {
+   "title": "We Have The Power – The Top 25 Power And Power-Related Albums Of 2026",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/04/we-have-the-power-the-top-25-power-and-power-related-albums-of-2026/",
+   "score": 1.5,
+   "bands": [
+    "We Have The Power",
+    "Alhambra",
+    "Alicia Cordisco",
+    "Anubis",
+    "Argion",
+    "Battleroar",
+    "Chaos Control",
+    "Dimhav",
+    "Dreamseeker",
+    "Epic",
+    "Finality",
+    "Galneryus",
+    "Godspear",
+    "Greyhawk",
+    "Icarus",
+    "Ilium",
+    "Ironflame",
+    "Jupiter",
+    "Lovebites",
+    "Power",
+    "Power Paladin",
+    "Prog Power",
+    "Progressive",
+    "Ristridi",
+    "Sacral Rage",
+    "SellSword",
+    "Thy Legacy",
+    "Triosphere",
+    "Triumpher",
+    "Unlucky Morpheus",
+    "Valcata",
+    "Vision Divine",
+    "Whirlwind"
+   ],
+   "ts": 1796382034.0
+  },
+  "https://toiletovhell.com/?p=134950": {
+   "title": "TOP ALBUMS OV 2026 W/ BROCK SAMSON & AARON!",
+   "source": "Toilet ov Hell",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-brock-samson-aaron/",
+   "score": 5.5,
+   "bands": [
+    "Aaron",
+    "Brock Samson"
+   ],
+   "ts": 1797440447.0
+  },
+  "https://toiletovhell.com/?p=134911": {
+   "title": "TOP ALBUMS OV 2026 W/ MEGACHILES & GAGE!",
+   "source": "Toilet ov Hell",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-megachiles-gage/",
+   "score": 0.0,
+   "bands": [
+    "Gage",
+    "Megachiles"
+   ],
+   "ts": 1797274764.0
+  },
+  "https://toiletovhell.com/?p=134775": {
+   "title": "TOP ALBUMS OV 2026 W/ LOGAN ALAN & DIARY OF DOOM!",
+   "source": "Toilet ov Hell",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-logan-alan-diary-of-doom/",
+   "score": 7.5,
+   "bands": [
+    "Diary of Doom",
+    "Logan Alan"
+   ],
+   "ts": 1797005093.0
+  },
+  "https://www.invisibleoranges.com/?p=64924": {
+   "title": "Tom Campagna’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/tom-campagnas-top-albums-of-2026/",
+   "score": 9.2,
+   "bands": [
+    "Chat Pile",
+    "exhumed",
+    "funebrarum",
+    "mother of graves",
+    "neurosis",
+    "snet",
+    "spirit possession",
+    "temple of void",
+    "warning",
+    "worm"
+   ],
+   "ts": 1797436745.0
+  },
+  "https://www.invisibleoranges.com/?p=64972": {
+   "title": "KAOS_agent’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/kaos_agents-top-albums-of-2026/",
+   "score": 11.2,
+   "bands": [
+    "astral alchemy",
+    "diabolus mecum semperterne!",
+    "flykt",
+    "forsman",
+    "hexenaltar",
+    "otras",
+    "riverflame",
+    "scimitar",
+    "silver wings",
+    "skulld"
+   ],
+   "ts": 1797344249.0
+  },
+  "https://www.invisibleoranges.com/?p=65003": {
+   "title": "Aidan Sibley’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/aidan-sibleys-top-albums-of-2026/",
+   "score": 2.5,
+   "bands": [
+    "agonanist",
+    "bigbrave",
+    "eastwood",
+    "elder",
+    "kaatayra",
+    "neurosis",
+    "powerplant",
+    "saidan",
+    "Sex Prisoner",
+    "warning"
+   ],
+   "ts": 1797257103.0
+  },
+  "https://www.invisibleoranges.com/?p=64976": {
+   "title": "Skot Thayer’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/skot-thayers-top-albums-of-2026/",
+   "score": 4.8,
+   "bands": [
+    "artificial brain",
+    "cave sermon",
+    "Chat Pile",
+    "genghis tron",
+    "immolation",
+    "møl",
+    "netherwilds",
+    "the ocean",
+    "void sector zero"
+   ],
+   "ts": 1797174060.0
+  },
+  "https://www.invisibleoranges.com/?p=64937": {
+   "title": "Caylen Darling’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/caylen-darlings-top-albums-of-2026/",
+   "score": 5.5,
+   "bands": [
+    "atheosophia",
+    "cardinal",
+    "deceptor",
+    "fellwinter",
+    "forlorn citadel",
+    "illit",
+    "iron slaught",
+    "melancolie du dhampir",
+    "stormkeep",
+    "trolldom"
+   ],
+   "ts": 1797090329.0
+  },
+  "https://www.invisibleoranges.com/?p=65008": {
+   "title": "Josh Rioux’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/josh-riouxs-top-albums-of-2026/",
+   "score": 1.5,
+   "bands": [
+    "bekor qilish",
+    "converge",
+    "cryptic shift",
+    "dream unending",
+    "elder",
+    "enslaved",
+    "fucked up",
+    "piss",
+    "portrayal of guilt",
+    "the silver"
+   ],
+   "ts": 1796917394.0
+  },
+  "https://www.invisibleoranges.com/?p=64959": {
+   "title": "William Pauper’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/william-paupers-top-albums-of-2026/",
+   "score": 0.5,
+   "bands": [
+    "arcanist",
+    "elyvilon",
+    "erang",
+    "eternal champion",
+    "fief",
+    "haken",
+    "heritage",
+    "i was there",
+    "realmwalk",
+    "sellsword",
+    "space cadets",
+    "toni iommi",
+    "ulk"
+   ],
+   "ts": 1796828000.0
+  }
+ }
+}
