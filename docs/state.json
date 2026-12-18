@@ -1564,7 +1564,7 @@
    "band": "Thy Catafalque",
    "album": "XIII: Sárga Erdő",
    "rating": 3.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=249397": {
    "id": "https://www.angrymetalguy.com/?p=249397",
@@ -1941,7 +1941,7 @@
    "band": "Virologist",
    "album": "Subjugation of Anthropoid Forms",
    "rating": 3.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=248696": {
    "id": "https://www.angrymetalguy.com/?p=248696",
@@ -2949,7 +2949,7 @@
    "band": "Insomnium",
    "album": "Netherworlds",
    "rating": 4.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=246827": {
    "id": "https://www.angrymetalguy.com/?p=246827",
@@ -3296,7 +3296,7 @@
    "band": "Sgàile",
    "album": "Onwards to Embrace the Echo",
    "rating": 4.0,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246405": {
    "id": "https://www.angrymetalguy.com/?p=246405",
@@ -6918,7 +6918,7 @@
    "band": "Virologist",
    "album": "Subjugation Of Anthropoid Forms",
    "rating": null,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://yourlastrites.com/?p=61569": {
    "id": "https://yourlastrites.com/?p=61569",
@@ -7206,7 +7206,7 @@
    "band": "The Keening",
    "album": "Devotion",
    "rating": null,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://yourlastrites.com/?p=61280": {
    "id": "https://yourlastrites.com/?p=61280",
@@ -7220,7 +7220,7 @@
    "band": "Godflesh",
    "album": "Decay",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://yourlastrites.com/?p=61272": {
    "id": "https://yourlastrites.com/?p=61272",
@@ -7262,7 +7262,7 @@
    "band": "Autumnfall",
    "album": "The Archaic Sins",
    "rating": null,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://yourlastrites.com/?p=61242": {
    "id": "https://yourlastrites.com/?p=61242",
@@ -7280,7 +7280,7 @@
    "band": "Mutation",
    "album": "Esoteric Order Of Debauchery",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61218": {
    "id": "https://yourlastrites.com/?p=61218",
@@ -8747,6 +8747,232 @@
    "band": null,
    "album": null,
    "rating": null
+  },
+  "https://www.angrymetalguy.com/?p=250360": {
+   "id": "https://www.angrymetalguy.com/?p=250360",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Parius – Alchestronomy Review",
+   "link": "https://www.angrymetalguy.com/parius-alchestronomy-review/",
+   "ts": 1797539876.0,
+   "score": 4.0,
+   "why": [
+    "death metal (+3)",
+    "progressive rock (-2)",
+    "AMG 4.0/5 (+3)"
+   ],
+   "band": "Parius",
+   "album": "Alchestronomy",
+   "rating": 4.0,
+   "list_hits": 0
+  },
+  "https://www.angrymetalguy.com/?p=252208": {
+   "id": "https://www.angrymetalguy.com/?p=252208",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Seid – Dystopolis Review",
+   "link": "https://www.angrymetalguy.com/seid-dystopolis-review/",
+   "ts": 1797513427.0,
+   "score": 2.5,
+   "why": [
+    "black metal (+3)",
+    "folk metal (-1)",
+    "AMG 3.0/5 (+0.5)"
+   ],
+   "band": "Seid",
+   "album": "Dystopolis",
+   "rating": 3.0,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275405": {
+   "id": "https://www.nocleansinging.com/?p=275405",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "AN NCS EP PREMIERE (AND A REVIEW):  [4672] — [APEX7]",
+   "link": "https://www.nocleansinging.com/2026/12/17/an-ncs-ep-premiere-and-a-review-4672-apex7/",
+   "ts": 1797526755.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.nocleansinging.com/?p=274896": {
+   "id": "https://www.nocleansinging.com/?p=274896",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "UNDERGROUND METAL FOR THE TRVE CURMUDGEON (BEST OF 2026 EDITION)",
+   "link": "https://www.nocleansinging.com/2026/12/17/underground-metal-for-the-trve-curmudgeon-best-of-2026-edition/",
+   "ts": 1797523006.0,
+   "score": 0.5,
+   "why": [
+    "underground in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "SurgicalBrute"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=61832": {
+   "id": "https://yourlastrites.com/?p=61832",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Dan Obstkrieg: Words About Sounds",
+   "link": "https://yourlastrites.com/2026/12/18/best-of-2026-dan-obstkrieg-words-about-sounds/",
+   "ts": 1797591600.0,
+   "score": 7.2,
+   "why": [
+    "heavy metal in text (+0.25)",
+    "compared to Astriferous (+3)",
+    "compared to Ruins of Beverast (+3)",
+    "Invictus label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Al Wootton",
+    "Anatomy of Habit",
+    "Antropoceno",
+    "Astriferous",
+    "Atomic Aggressor",
+    "Autumnfall",
+    "Ben Wendel",
+    "Beth Orton",
+    "ch'ahom",
+    "Claire Cronin",
+    "Cryptworm",
+    "Cult Of Luna",
+    "Dave Douglas",
+    "Deafkids",
+    "Degenerate Synapse",
+    "Desecation",
+    "Desert Collider",
+    "Desiccation",
+    "Draconian",
+    "Ecchymosis",
+    "Ectovoid",
+    "Edler",
+    "EFfluence",
+    "Egregore",
+    "Enshine",
+    "Fake Dust",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Gozu",
+    "Growth",
+    "Gyldensterna",
+    "Henry Threadgill",
+    "Hollie Kenniff",
+    "Holy Tongue",
+    "Icarion Oath",
+    "Ignobleth",
+    "Immolation",
+    "Insomnium",
+    "Invictus",
+    "Ivo Perelman",
+    "James Brandon Lewis",
+    "Kanaan",
+    "Lia Kohl",
+    "Lividus",
+    "Lyo XS",
+    "Mali Obomsawin",
+    "Manes",
+    "Matthew Shipp",
+    "Miscreance",
+    "Morbid Stench",
+    "Mutation",
+    "Nedgravd",
+    "Neural Indent",
+    "Neurosis",
+    "Nia Archives",
+    "Nuclear Tomb",
+    "Otras",
+    "Patricia Brennan",
+    "Petrale",
+    "Phendrana",
+    "Power Paladin",
+    "Raw Addict",
+    "REZN",
+    "Ride For Revenge",
+    "Sarah Davachi",
+    "Shakali",
+    "Shane Parish",
+    "Sift",
+    "Sigh",
+    "Subserviency",
+    "Sylvie Courvoisier",
+    "Tantric Bile",
+    "The Keening",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Tomeka Reid",
+    "Trichomoniasis",
+    "Triosphere",
+    "Urarv",
+    "Venthiax",
+    "Virologist",
+    "Wadada Leo Smith",
+    "Weedpecker",
+    "Zorn"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://toiletovhell.com/?p=134940": {
+   "id": "https://toiletovhell.com/?p=134940",
+   "kind": "review",
+   "source": "Toilet ov Hell",
+   "title": "Label Roundup: Bussin’ Heads with Daze",
+   "link": "https://toiletovhell.com/label-roundup-bussin-heads-with-daze/",
+   "ts": 1797526838.0,
+   "score": 1.5,
+   "why": [
+    "death metal in text (+1.5)",
+    "hardcore in text (+1)",
+    "stoner rock in text (-1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.invisibleoranges.com/?p=64953": {
+   "id": "https://www.invisibleoranges.com/?p=64953",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Steve Lampiris’ Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/steve-lampiris-top-albums-of-2026/",
+   "ts": 1797528874.0,
+   "score": 3.2,
+   "why": [
+    "blackened in text (+1)",
+    "thrash in text (+0.75)",
+    "speed metal in text (+1)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "archspire",
+    "electric callboy",
+    "hellripper",
+    "jesse welles",
+    "king gizzard",
+    "lamb of god",
+    "mastodon",
+    "metalite",
+    "sgaile",
+    "witch ripper"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -9382,6 +9608,129 @@
     "turpitude"
    ],
    "ts": 1796664449.0
+  },
+  "https://www.nocleansinging.com/?p=274896": {
+   "title": "UNDERGROUND METAL FOR THE TRVE CURMUDGEON (BEST OF 2026 EDITION)",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/17/underground-metal-for-the-trve-curmudgeon-best-of-2026-edition/",
+   "score": 0.5,
+   "bands": [
+    "SurgicalBrute"
+   ],
+   "ts": 1797523006.0
+  },
+  "https://yourlastrites.com/?p=61832": {
+   "title": "Best Of 2026 – Dan Obstkrieg: Words About Sounds",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/18/best-of-2026-dan-obstkrieg-words-about-sounds/",
+   "score": 7.2,
+   "bands": [
+    "Al Wootton",
+    "Anatomy of Habit",
+    "Antropoceno",
+    "Astriferous",
+    "Atomic Aggressor",
+    "Autumnfall",
+    "Ben Wendel",
+    "Beth Orton",
+    "ch'ahom",
+    "Claire Cronin",
+    "Cryptworm",
+    "Cult Of Luna",
+    "Dave Douglas",
+    "Deafkids",
+    "Degenerate Synapse",
+    "Desecation",
+    "Desert Collider",
+    "Desiccation",
+    "Draconian",
+    "Ecchymosis",
+    "Ectovoid",
+    "Edler",
+    "EFfluence",
+    "Egregore",
+    "Enshine",
+    "Fake Dust",
+    "Fluisteraars",
+    "Funebrarum",
+    "Godflesh",
+    "Gozu",
+    "Growth",
+    "Gyldensterna",
+    "Henry Threadgill",
+    "Hollie Kenniff",
+    "Holy Tongue",
+    "Icarion Oath",
+    "Ignobleth",
+    "Immolation",
+    "Insomnium",
+    "Invictus",
+    "Ivo Perelman",
+    "James Brandon Lewis",
+    "Kanaan",
+    "Lia Kohl",
+    "Lividus",
+    "Lyo XS",
+    "Mali Obomsawin",
+    "Manes",
+    "Matthew Shipp",
+    "Miscreance",
+    "Morbid Stench",
+    "Mutation",
+    "Nedgravd",
+    "Neural Indent",
+    "Neurosis",
+    "Nia Archives",
+    "Nuclear Tomb",
+    "Otras",
+    "Patricia Brennan",
+    "Petrale",
+    "Phendrana",
+    "Power Paladin",
+    "Raw Addict",
+    "REZN",
+    "Ride For Revenge",
+    "Sarah Davachi",
+    "Shakali",
+    "Shane Parish",
+    "Sift",
+    "Sigh",
+    "Subserviency",
+    "Sylvie Courvoisier",
+    "Tantric Bile",
+    "The Keening",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Tomeka Reid",
+    "Trichomoniasis",
+    "Triosphere",
+    "Urarv",
+    "Venthiax",
+    "Virologist",
+    "Wadada Leo Smith",
+    "Weedpecker",
+    "Zorn"
+   ],
+   "ts": 1797591600.0
+  },
+  "https://www.invisibleoranges.com/?p=64953": {
+   "title": "Steve Lampiris’ Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/steve-lampiris-top-albums-of-2026/",
+   "score": 3.2,
+   "bands": [
+    "archspire",
+    "electric callboy",
+    "hellripper",
+    "jesse welles",
+    "king gizzard",
+    "lamb of god",
+    "mastodon",
+    "metalite",
+    "sgaile",
+    "witch ripper"
+   ],
+   "ts": 1797528874.0
   }
  }
 }
