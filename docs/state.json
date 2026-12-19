@@ -8973,6 +8973,81 @@
     "witch ripper"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275462": {
+   "id": "https://www.nocleansinging.com/?p=275462",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  SADAEL — “WRATH”",
+   "link": "https://www.nocleansinging.com/2026/12/18/an-ncs-premiere-sadael-wrath/",
+   "ts": 1797612761.0,
+   "score": 3.5,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "death/doom in text (+1)",
+    "doom in text (+0.5)"
+   ],
+   "band": "Sadael",
+   "album": "Wrath",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275456": {
+   "id": "https://www.nocleansinging.com/?p=275456",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  ET MORIEMUR — “PROFUNDO”",
+   "link": "https://www.nocleansinging.com/2026/12/18/an-ncs-premiere-et-moriemur-profundo/",
+   "ts": 1797609478.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Et Moriemur",
+   "album": "Profundo",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275453": {
+   "id": "https://www.nocleansinging.com/?p=275453",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026: A TOP 20 LIST BY WIL CIFER",
+   "link": "https://www.nocleansinging.com/2026/12/18/listmania-2026-a-top-20-list-by-wil-cifer/",
+   "ts": 1797605938.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Wil Cifer"
+   ],
+   "watch": []
+  },
+  "https://toiletovhell.com/?p=134994": {
+   "id": "https://toiletovhell.com/?p=134994",
+   "kind": "list",
+   "source": "Toilet ov Hell",
+   "title": "TOP ALBUMS OV 2026 W/ RELIQUARY TOWER & METAL-AGED MOM!",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-reliquary-tower-metal-aged-mom/",
+   "ts": 1797608180.0,
+   "score": 4.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "hardcore in text (+1)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Reliquary Tower"
+   ],
+   "watch": [
+    "Anagnorisis"
+   ]
   }
  },
  "lists": {
@@ -9731,6 +9806,26 @@
     "witch ripper"
    ],
    "ts": 1797528874.0
+  },
+  "https://www.nocleansinging.com/?p=275453": {
+   "title": "LISTMANIA 2026: A TOP 20 LIST BY WIL CIFER",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/18/listmania-2026-a-top-20-list-by-wil-cifer/",
+   "score": 0.0,
+   "bands": [
+    "Wil Cifer"
+   ],
+   "ts": 1797605938.0
+  },
+  "https://toiletovhell.com/?p=134994": {
+   "title": "TOP ALBUMS OV 2026 W/ RELIQUARY TOWER & METAL-AGED MOM!",
+   "source": "Toilet ov Hell",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-reliquary-tower-metal-aged-mom/",
+   "score": 4.5,
+   "bands": [
+    "Reliquary Tower"
+   ],
+   "ts": 1797608180.0
   }
  }
 }
