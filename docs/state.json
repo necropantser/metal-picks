@@ -9048,6 +9048,38 @@
    "watch": [
     "Anagnorisis"
    ]
+  },
+  "https://www.invisibleoranges.com/?p=65014": {
+   "id": "https://www.invisibleoranges.com/?p=65014",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Eric Wing’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/eric-wings-top-albums-of-2026/",
+   "ts": 1797694464.0,
+   "score": 5.8,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "crust in text (+1)",
+    "Dying Victims label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "dark fortress seer",
+    "deceptor",
+    "emptiness",
+    "iron firmament",
+    "jordan day",
+    "melancolie du dhampir",
+    "panopticon",
+    "Silent millenia",
+    "stormkeep",
+    "stormpyre"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -9826,6 +9858,25 @@
     "Reliquary Tower"
    ],
    "ts": 1797608180.0
+  },
+  "https://www.invisibleoranges.com/?p=65014": {
+   "title": "Eric Wing’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/eric-wings-top-albums-of-2026/",
+   "score": 5.8,
+   "bands": [
+    "dark fortress seer",
+    "deceptor",
+    "emptiness",
+    "iron firmament",
+    "jordan day",
+    "melancolie du dhampir",
+    "panopticon",
+    "Silent millenia",
+    "stormkeep",
+    "stormpyre"
+   ],
+   "ts": 1797694464.0
   }
  }
 }
