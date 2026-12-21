@@ -9080,6 +9080,86 @@
     "stormpyre"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275530": {
+   "id": "https://www.nocleansinging.com/?p=275530",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "SHADES OF BLACK:  AVSLUT, SAMMALHAUTA, ANIMUS BARATHRUM, MONDO CANE",
+   "link": "https://www.nocleansinging.com/2026/12/20/shades-of-black-avslut-sammalhauta-animus-barathrum-mondo-cane/",
+   "ts": 1797794984.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://yourlastrites.com/?p=61949": {
+   "id": "https://yourlastrites.com/?p=61949",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Spencer Hotz: What Did She Saaaaaaayyyy?!?!",
+   "link": "https://yourlastrites.com/2026/12/21/best-of-2026-spencer-hotz-what-did-she-saaaaaaayyyy/",
+   "ts": 1797850802.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "A Forest of Stars",
+    "Anatomy of Habit",
+    "Artificial Brain",
+    "Casket Sealed Shut",
+    "Cripple Bastards",
+    "Defaced",
+    "Deliquesce",
+    "EFfluence",
+    "Elitist",
+    "Epitaphe",
+    "Fake Dust",
+    "Gadget",
+    "Gorrch",
+    "Great Falls",
+    "Growth",
+    "High on Formaldehyde",
+    "Ignobleth",
+    "Lividus",
+    "Melting Rot",
+    "Neural Indent",
+    "Neurosis",
+    "Owl",
+    "Primitive Rage",
+    "Replicant",
+    "REZN",
+    "Subserviency",
+    "Sulfuric Cautery",
+    "Tantric Bile",
+    "The Keening",
+    "the mosaic window",
+    "Traffic Death",
+    "Veilcaste",
+    "Zorn"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=65111": {
+   "id": "https://www.invisibleoranges.com/?p=65111",
+   "kind": "review",
+   "source": "Invisible Oranges",
+   "title": "Calvary and Veins Like Vines Cap Off 2026 In Chilling Fashion (Album Review)",
+   "link": "https://www.invisibleoranges.com/calvary-and-veins-like-vines-cap-off-2026-in-chilling-fashion-album-review/",
+   "ts": 1797775500.0,
+   "score": 3.5,
+   "why": [
+    "black metal (+3)",
+    "demo in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
   }
  },
  "lists": {
@@ -9877,6 +9957,48 @@
     "stormpyre"
    ],
    "ts": 1797694464.0
+  },
+  "https://yourlastrites.com/?p=61949": {
+   "title": "Best Of 2026 – Spencer Hotz: What Did She Saaaaaaayyyy?!?!",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/21/best-of-2026-spencer-hotz-what-did-she-saaaaaaayyyy/",
+   "score": 0.0,
+   "bands": [
+    "A Forest of Stars",
+    "Anatomy of Habit",
+    "Artificial Brain",
+    "Casket Sealed Shut",
+    "Cripple Bastards",
+    "Defaced",
+    "Deliquesce",
+    "EFfluence",
+    "Elitist",
+    "Epitaphe",
+    "Fake Dust",
+    "Gadget",
+    "Gorrch",
+    "Great Falls",
+    "Growth",
+    "High on Formaldehyde",
+    "Ignobleth",
+    "Lividus",
+    "Melting Rot",
+    "Neural Indent",
+    "Neurosis",
+    "Owl",
+    "Primitive Rage",
+    "Replicant",
+    "REZN",
+    "Subserviency",
+    "Sulfuric Cautery",
+    "Tantric Bile",
+    "The Keening",
+    "the mosaic window",
+    "Traffic Death",
+    "Veilcaste",
+    "Zorn"
+   ],
+   "ts": 1797850802.0
   }
  }
 }
