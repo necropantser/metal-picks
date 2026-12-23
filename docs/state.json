@@ -9245,6 +9245,105 @@
     "worm"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275579": {
+   "id": "https://www.nocleansinging.com/?p=275579",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "AN NCS EP PREMIERE (AND A REVIEW):  WEERZIN — “ZWIJNENBESTIJGER”",
+   "link": "https://www.nocleansinging.com/2026/12/22/an-ncs-ep-premiere-and-a-review-weerzin-zwijnenbestijger/",
+   "ts": 1797962335.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Weerzin",
+   "album": "Zwijnenbestijger",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275569": {
+   "id": "https://www.nocleansinging.com/?p=275569",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  DISCHORDIA — “THE NIGHT OF THE HARVEST”",
+   "link": "https://www.nocleansinging.com/2026/12/22/an-ncs-premiere-dischordia-the-night-of-the-harvest/",
+   "ts": 1797958658.0,
+   "score": 3.5,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "death metal in text (+1.5)"
+   ],
+   "band": "Dischordia",
+   "album": "The Night Of The Harvest",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275563": {
+   "id": "https://www.nocleansinging.com/?p=275563",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  ANTZAAT — “AD NAUSEUM”",
+   "link": "https://www.nocleansinging.com/2026/12/22/an-ncs-premiere-antzaat-ad-nauseum/",
+   "ts": 1797955219.0,
+   "score": 3.5,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "black metal in text (+1.5)"
+   ],
+   "band": "Antzaat",
+   "album": "Ad Nauseum",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275412": {
+   "id": "https://www.nocleansinging.com/?p=275412",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART TWO: 40-31",
+   "link": "https://www.nocleansinging.com/2026/12/22/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-two-40-31/",
+   "ts": 1797951425.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "DGR"
+   ],
+   "watch": []
+  },
+  "https://ninecircles.co/?p=137958": {
+   "id": "https://ninecircles.co/?p=137958",
+   "kind": "list",
+   "source": "Nine Circles",
+   "title": "Best of 2026: Josh’s List",
+   "link": "https://ninecircles.co/2026/12/22/best-of-2026-joshs-list/",
+   "ts": 1797955200.0,
+   "score": 2.2,
+   "why": [
+    "heavy metal in text (+0.25)",
+    "mentions Dreadnought (+2)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Columns",
+    "Altarage",
+    "ectovoid",
+    "EOY",
+    "frozen soul",
+    "lair of the minotaur",
+    "lamb of god",
+    "leviathan",
+    "protest the hero",
+    "shine",
+    "worm"
+   ],
+   "watch": [
+    "Dreadnought"
+   ]
   }
  },
  "lists": {
@@ -10129,6 +10228,36 @@
     "worm"
    ],
    "ts": 1797875437.0
+  },
+  "https://www.nocleansinging.com/?p=275412": {
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART TWO: 40-31",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/22/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-two-40-31/",
+   "score": 0.0,
+   "bands": [
+    "DGR"
+   ],
+   "ts": 1797951425.0
+  },
+  "https://ninecircles.co/?p=137958": {
+   "title": "Best of 2026: Josh’s List",
+   "source": "Nine Circles",
+   "link": "https://ninecircles.co/2026/12/22/best-of-2026-joshs-list/",
+   "score": 2.2,
+   "bands": [
+    "Columns",
+    "Altarage",
+    "ectovoid",
+    "EOY",
+    "frozen soul",
+    "lair of the minotaur",
+    "lamb of god",
+    "leviathan",
+    "protest the hero",
+    "shine",
+    "worm"
+   ],
+   "ts": 1797955200.0
   }
  }
 }
