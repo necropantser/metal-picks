@@ -2429,7 +2429,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": 3.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=247843": {
    "id": "https://www.angrymetalguy.com/?p=247843",
@@ -2483,7 +2483,7 @@
    "band": "Trolldom",
    "album": "Tronen",
    "rating": 2.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=247245": {
    "id": "https://www.angrymetalguy.com/?p=247245",
@@ -3162,7 +3162,7 @@
    "band": "Smoulder",
    "album": "Witch Wife in an Alien World",
    "rating": 2.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246479": {
    "id": "https://www.angrymetalguy.com/?p=246479",
@@ -7062,7 +7062,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61311": {
    "id": "https://yourlastrites.com/?p=61311",
@@ -9344,6 +9344,150 @@
    "watch": [
     "Dreadnought"
    ]
+  },
+  "https://www.nocleansinging.com/?p=275611": {
+   "id": "https://www.nocleansinging.com/?p=275611",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  SERPENT CORPSE — “LOST IN A LABYRINTH OF FOG”",
+   "link": "https://www.nocleansinging.com/2026/12/23/an-ncs-premiere-serpent-corpse-lost-in-a-labyrinth-of-fog/",
+   "ts": 1798046001.0,
+   "score": 3.5,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "death metal in text (+1.5)"
+   ],
+   "band": "Serpent Corpse",
+   "album": "Lost In A Labyrinth Of Fog",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275603": {
+   "id": "https://www.nocleansinging.com/?p=275603",
+   "kind": "track",
+   "source": "No Clean Singing",
+   "title": "AN NCS PREMIERE:  MORTAL — “EMPTINESS OF A STARLIT NIGHT”",
+   "link": "https://www.nocleansinging.com/2026/12/23/an-ncs-premiere-mortal-emptiness-of-a-starlit-night/",
+   "ts": 1798041306.0,
+   "score": 2.0,
+   "why": [
+    "No Clean Singing baseline (+2)"
+   ],
+   "band": "Mortal",
+   "album": "Emptiness Of A Starlit Night",
+   "rating": null,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275413": {
+   "id": "https://www.nocleansinging.com/?p=275413",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART THREE: 30-21",
+   "link": "https://www.nocleansinging.com/2026/12/23/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-three-30-21/",
+   "ts": 1798037800.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "DGR"
+   ],
+   "watch": []
+  },
+  "https://toiletovhell.com/?p=135064": {
+   "id": "https://toiletovhell.com/?p=135064",
+   "kind": "list",
+   "source": "Toilet ov Hell",
+   "title": "TOP ALBUMS OV 2026 W/ 365 DAYS OF HORROR, SPEAR & ROLDERATHIS!",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-365-days-of-horror-spear-rolderathis/",
+   "ts": 1798045364.0,
+   "score": 4.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death-doom in text (+1)",
+    "heavy metal in text (+0.25)",
+    "hardcore in text (+1)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Spear"
+   ],
+   "watch": [
+    "Skulld"
+   ]
+  },
+  "https://ninecircles.co/?p=137310": {
+   "id": "https://ninecircles.co/?p=137310",
+   "kind": "list",
+   "source": "Nine Circles",
+   "title": "Best of 2026: Colin’s List",
+   "link": "https://ninecircles.co/2026/12/23/best-of-2026-colins-list/",
+   "ts": 1798041600.0,
+   "score": 5.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "doom in text (+0.5)",
+    "20 Buck Spin label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Columns",
+    "cryptic shift",
+    "dungeon serpent",
+    "egregore",
+    "enslaved",
+    "EOY",
+    "iron firmament",
+    "lander",
+    "panopticon",
+    "trolldom",
+    "vafurlogi"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=64998": {
+   "id": "https://www.invisibleoranges.com/?p=64998",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Dennis J. Seese’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/dennis-j-seeses-top-albums-of-2026/",
+   "ts": 1798061010.0,
+   "score": 9.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "hardcore in text (+1)",
+    "doom in text (+0.5)",
+    "compared to Hulder (+3)",
+    "20 Buck Spin label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "darkthrone",
+    "devourment",
+    "elder",
+    "hulder",
+    "melvins & napalm death",
+    "monolord",
+    "nunslaughter",
+    "smoulder",
+    "sunn O)))",
+    "uncle acid and the deadbeats"
+   ],
+   "watch": [
+    "Hulder"
+   ]
   }
  },
  "lists": {
@@ -10258,6 +10402,65 @@
     "worm"
    ],
    "ts": 1797955200.0
+  },
+  "https://www.nocleansinging.com/?p=275413": {
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART THREE: 30-21",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/23/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-three-30-21/",
+   "score": 0.0,
+   "bands": [
+    "DGR"
+   ],
+   "ts": 1798037800.0
+  },
+  "https://toiletovhell.com/?p=135064": {
+   "title": "TOP ALBUMS OV 2026 W/ 365 DAYS OF HORROR, SPEAR & ROLDERATHIS!",
+   "source": "Toilet ov Hell",
+   "link": "https://toiletovhell.com/top-albums-ov-2026-w-365-days-of-horror-spear-rolderathis/",
+   "score": 4.2,
+   "bands": [
+    "Spear"
+   ],
+   "ts": 1798045364.0
+  },
+  "https://ninecircles.co/?p=137310": {
+   "title": "Best of 2026: Colin’s List",
+   "source": "Nine Circles",
+   "link": "https://ninecircles.co/2026/12/23/best-of-2026-colins-list/",
+   "score": 5.2,
+   "bands": [
+    "Columns",
+    "cryptic shift",
+    "dungeon serpent",
+    "egregore",
+    "enslaved",
+    "EOY",
+    "iron firmament",
+    "lander",
+    "panopticon",
+    "trolldom",
+    "vafurlogi"
+   ],
+   "ts": 1798041600.0
+  },
+  "https://www.invisibleoranges.com/?p=64998": {
+   "title": "Dennis J. Seese’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/dennis-j-seeses-top-albums-of-2026/",
+   "score": 9.2,
+   "bands": [
+    "darkthrone",
+    "devourment",
+    "elder",
+    "hulder",
+    "melvins & napalm death",
+    "monolord",
+    "nunslaughter",
+    "smoulder",
+    "sunn O)))",
+    "uncle acid and the deadbeats"
+   ],
+   "ts": 1798061010.0
   }
  }
 }
