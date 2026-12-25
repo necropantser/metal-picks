@@ -1330,7 +1330,7 @@
    "band": "Iommi",
    "album": "From the Dark",
    "rating": 4.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=248135": {
    "id": "https://www.angrymetalguy.com/?p=248135",
@@ -2429,7 +2429,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": 3.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=247843": {
    "id": "https://www.angrymetalguy.com/?p=247843",
@@ -3555,7 +3555,7 @@
    "band": "The Ocean",
    "album": "Solaris",
    "rating": 3.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=245286": {
    "id": "https://www.angrymetalguy.com/?p=245286",
@@ -7062,7 +7062,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://yourlastrites.com/?p=61311": {
    "id": "https://yourlastrites.com/?p=61311",
@@ -9488,6 +9488,160 @@
    "watch": [
     "Hulder"
    ]
+  },
+  "https://www.angrymetalguy.com/?p=251078": {
+   "id": "https://www.angrymetalguy.com/?p=251078",
+   "kind": "review",
+   "source": "Angry Metal Guy",
+   "title": "Pensées Nocturnes – Alignement Désastre Review",
+   "link": "https://www.angrymetalguy.com/pensees-nocturnes-alignement-desastre-review/",
+   "ts": 1798142349.0,
+   "score": 7.0,
+   "why": [
+    "black metal (+3)",
+    "Les Acteurs de l'Ombre label (+1)",
+    "AMG 4.0/5 (+3)"
+   ],
+   "band": "Pensées Nocturnes",
+   "album": "Alignement Désastre",
+   "rating": 4.0,
+   "list_hits": 0
+  },
+  "https://www.nocleansinging.com/?p=275414": {
+   "id": "https://www.nocleansinging.com/?p=275414",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART FOUR: 20-11",
+   "link": "https://www.nocleansinging.com/2026/12/24/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-four-20-11/",
+   "ts": 1798131469.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "DGR"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275533": {
+   "id": "https://www.nocleansinging.com/?p=275533",
+   "kind": "review",
+   "source": "No Clean Singing",
+   "title": "OBSCURITIES – VOLUME XXXV: ANOTHER YEAR IN THE BOOKS",
+   "link": "https://www.nocleansinging.com/2026/12/24/obscurities-volume-xxxv-another-year-in-the-books/",
+   "ts": 1798127868.0,
+   "score": 5.0,
+   "why": [
+    "No Clean Singing baseline (+2)",
+    "compared to Nordjevel (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.nocleansinging.com/?p=275290": {
+   "id": "https://www.nocleansinging.com/?p=275290",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM PROFESSOR D. GROVER THE XIIITH",
+   "link": "https://www.nocleansinging.com/2026/12/24/listmania-2026-a-year-end-list-from-professor-d-grover-the-xiiith/",
+   "ts": 1798124215.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Professor D. Grover the XIIIth"
+   ],
+   "watch": []
+  },
+  "https://ninecircles.co/?p=138068": {
+   "id": "https://ninecircles.co/?p=138068",
+   "kind": "review",
+   "source": "Nine Circles",
+   "title": "Album Review: Skagos – Stricken",
+   "link": "https://ninecircles.co/2026/12/24/album-review-skagos-stricken/",
+   "ts": 1798138800.0,
+   "score": 3.5,
+   "why": [
+    "black metal (+3)",
+    "atmospheric black metal in text (+1)",
+    "post-rock in text (-0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
+  },
+  "https://www.invisibleoranges.com/?p=64931": {
+   "id": "https://www.invisibleoranges.com/?p=64931",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Rhys Brydon-Williams’ Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/rhys-brydon-williams-top-albums-of-2026/",
+   "ts": 1798126974.0,
+   "score": 10.8,
+   "why": [
+    "black metal in text (+1.5)",
+    "atmospheric black metal in text (+1)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "hardcore in text (+1)",
+    "crust in text (+1)",
+    "grind in text (+0.75)",
+    "grindcore in text (+0.75)",
+    "doom in text (+0.5)",
+    "underground in text (+0.5)",
+    "demo in text (+0.5)",
+    "Flatspot label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "barbarian",
+    "emaciate",
+    "fake dust",
+    "gibbeting",
+    "moisturizer",
+    "ordh",
+    "retained surgical instrument",
+    "retorsion",
+    "sick",
+    "trollcraft"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=65024": {
+   "id": "https://www.invisibleoranges.com/?p=65024",
+   "kind": "list",
+   "source": "Invisible Oranges",
+   "title": "Kevin Zecchel’s Top Albums of 2026",
+   "link": "https://www.invisibleoranges.com/kevin-zecchels-top-albums-of-2026/",
+   "ts": 1798126957.0,
+   "score": 5.8,
+   "why": [
+    "black metal (+3)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "cairiss",
+    "elder",
+    "enslaved",
+    "immolation",
+    "iommi",
+    "lucerne hammer",
+    "papangu",
+    "stormkeep",
+    "the ocean"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -10461,6 +10615,63 @@
     "uncle acid and the deadbeats"
    ],
    "ts": 1798061010.0
+  },
+  "https://www.nocleansinging.com/?p=275414": {
+   "title": "NOT JUST AN ELECTRICAL FIRE:  THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART FOUR: 20-11",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/24/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-four-20-11/",
+   "score": 0.0,
+   "bands": [
+    "DGR"
+   ],
+   "ts": 1798131469.0
+  },
+  "https://www.nocleansinging.com/?p=275290": {
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM PROFESSOR D. GROVER THE XIIITH",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/24/listmania-2026-a-year-end-list-from-professor-d-grover-the-xiiith/",
+   "score": 0.0,
+   "bands": [
+    "Professor D. Grover the XIIIth"
+   ],
+   "ts": 1798124215.0
+  },
+  "https://www.invisibleoranges.com/?p=64931": {
+   "title": "Rhys Brydon-Williams’ Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/rhys-brydon-williams-top-albums-of-2026/",
+   "score": 10.8,
+   "bands": [
+    "barbarian",
+    "emaciate",
+    "fake dust",
+    "gibbeting",
+    "moisturizer",
+    "ordh",
+    "retained surgical instrument",
+    "retorsion",
+    "sick",
+    "trollcraft"
+   ],
+   "ts": 1798126974.0
+  },
+  "https://www.invisibleoranges.com/?p=65024": {
+   "title": "Kevin Zecchel’s Top Albums of 2026",
+   "source": "Invisible Oranges",
+   "link": "https://www.invisibleoranges.com/kevin-zecchels-top-albums-of-2026/",
+   "score": 5.8,
+   "bands": [
+    "cairiss",
+    "elder",
+    "enslaved",
+    "immolation",
+    "iommi",
+    "lucerne hammer",
+    "papangu",
+    "stormkeep",
+    "the ocean"
+   ],
+   "ts": 1798126957.0
   }
  }
 }
