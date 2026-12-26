@@ -1330,7 +1330,7 @@
    "band": "Iommi",
    "album": "From the Dark",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=248135": {
    "id": "https://www.angrymetalguy.com/?p=248135",
@@ -1941,7 +1941,7 @@
    "band": "Virologist",
    "album": "Subjugation of Anthropoid Forms",
    "rating": 3.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=248696": {
    "id": "https://www.angrymetalguy.com/?p=248696",
@@ -2429,7 +2429,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": 3.0,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://www.angrymetalguy.com/?p=247843": {
    "id": "https://www.angrymetalguy.com/?p=247843",
@@ -2988,7 +2988,7 @@
    "band": "Mother of Graves",
    "album": "The Light That Keeps Us",
    "rating": 3.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=246751": {
    "id": "https://www.angrymetalguy.com/?p=246751",
@@ -6918,7 +6918,7 @@
    "band": "Virologist",
    "album": "Subjugation Of Anthropoid Forms",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61569": {
    "id": "https://yourlastrites.com/?p=61569",
@@ -6955,7 +6955,7 @@
    "band": "The Mosaic Window",
    "album": "Answered Prayers",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61520": {
    "id": "https://yourlastrites.com/?p=61520",
@@ -7062,7 +7062,7 @@
    "band": "Enslaved",
    "album": "Mið",
    "rating": null,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://yourlastrites.com/?p=61311": {
    "id": "https://yourlastrites.com/?p=61311",
@@ -7154,7 +7154,7 @@
    "band": "Mother Of Graves",
    "album": "The Light That Keeps Us",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://yourlastrites.com/?p=61303": {
    "id": "https://yourlastrites.com/?p=61303",
@@ -7280,7 +7280,7 @@
    "band": "Mutation",
    "album": "Esoteric Order Of Debauchery",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://yourlastrites.com/?p=61218": {
    "id": "https://yourlastrites.com/?p=61218",
@@ -7300,7 +7300,7 @@
    "band": "Dissimulator",
    "album": "Artifice Dissolves",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://toiletovhell.com/?p=134710": {
    "id": "https://toiletovhell.com/?p=134710",
@@ -9642,6 +9642,74 @@
     "the ocean"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275660": {
+   "id": "https://www.nocleansinging.com/?p=275660",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "NOT JUST AN ELECTRICAL FIRE: THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART FIVE: 10-1",
+   "link": "https://www.nocleansinging.com/2026/12/25/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-five-10-1/",
+   "ts": 1798210586.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "DGR"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=62087": {
+   "id": "https://yourlastrites.com/?p=62087",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026 – Blizzard Of Jozzsh: You’re Only As Good As Your Last Game",
+   "link": "https://yourlastrites.com/2026/12/23/62087/",
+   "ts": 1798023629.0,
+   "score": 13.8,
+   "why": [
+    "black metal in text (+1.5)",
+    "blackened in text (+1)",
+    "death metal in text (+1.5)",
+    "osdm in text (+1.5)",
+    "death-doom in text (+1)",
+    "dissonant in text (+0.5)",
+    "thrash in text (+0.75)",
+    "blackened thrash in text (+1.25)",
+    "grindcore in text (+0.75)",
+    "doom in text (+0.5)",
+    "underground in text (+0.5)",
+    "compared to Mother of Graves (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Atomic Aggressor",
+    "Desecation",
+    "Dissimulator",
+    "Ectovoid",
+    "Enslaved",
+    "Funebrarum",
+    "Gorrch",
+    "Hellripper",
+    "Immolation",
+    "Iommi",
+    "Mother of Graves",
+    "Mutation",
+    "Neurosis",
+    "Raw Addict",
+    "Sallow Moth",
+    "Scimitar",
+    "Sigh",
+    "the mosaic window",
+    "Trichomoniasis",
+    "Virologist"
+   ],
+   "watch": [
+    "Mother of Graves"
+   ]
   }
  },
  "lists": {
@@ -10672,6 +10740,45 @@
     "the ocean"
    ],
    "ts": 1798126957.0
+  },
+  "https://www.nocleansinging.com/?p=275660": {
+   "title": "NOT JUST AN ELECTRICAL FIRE: THE DGR 2026 YEAR-END LIST OR BRAIN SHORT-CIRCUITING – LIKELY BOTH – PART FIVE: 10-1",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/25/not-just-an-electrical-fire-the-dgr-2026-year-end-list-or-brain-short-circuiting-likely-both-part-five-10-1/",
+   "score": 0.0,
+   "bands": [
+    "DGR"
+   ],
+   "ts": 1798210586.0
+  },
+  "https://yourlastrites.com/?p=62087": {
+   "title": "Best Of 2026 – Blizzard Of Jozzsh: You’re Only As Good As Your Last Game",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/23/62087/",
+   "score": 13.8,
+   "bands": [
+    "Atomic Aggressor",
+    "Desecation",
+    "Dissimulator",
+    "Ectovoid",
+    "Enslaved",
+    "Funebrarum",
+    "Gorrch",
+    "Hellripper",
+    "Immolation",
+    "Iommi",
+    "Mother of Graves",
+    "Mutation",
+    "Neurosis",
+    "Raw Addict",
+    "Sallow Moth",
+    "Scimitar",
+    "Sigh",
+    "the mosaic window",
+    "Trichomoniasis",
+    "Virologist"
+   ],
+   "ts": 1798023629.0
   }
  }
 }
