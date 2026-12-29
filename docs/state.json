@@ -1130,7 +1130,7 @@
    "band": "Sidewinder",
    "album": "Dominion",
    "rating": 4.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=250699": {
    "id": "https://www.angrymetalguy.com/?p=250699",
@@ -2172,7 +2172,7 @@
    "band": "Konvent",
    "album": "Firesky",
    "rating": 4.5,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=248205": {
    "id": "https://www.angrymetalguy.com/?p=248205",
@@ -2191,7 +2191,7 @@
    "band": "Extol",
    "album": "Aura of Decay",
    "rating": 3.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=247414": {
    "id": "https://www.angrymetalguy.com/?p=247414",
@@ -2634,7 +2634,7 @@
    "band": "Cursebinder",
    "album": "Psychohazard",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=247235": {
    "id": "https://www.angrymetalguy.com/?p=247235",
@@ -2812,7 +2812,7 @@
    "band": "Fvneral Fvkk",
    "album": "Indecent Idols",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=246838": {
    "id": "https://www.angrymetalguy.com/?p=246838",
@@ -3027,7 +3027,7 @@
    "band": "Iapetus",
    "album": "The Mother Void",
    "rating": 3.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246633": {
    "id": "https://www.angrymetalguy.com/?p=246633",
@@ -3218,7 +3218,7 @@
    "band": "Villagers of Ioannina City",
    "album": "Venceremos",
    "rating": 4.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=244733": {
    "id": "https://www.angrymetalguy.com/?p=244733",
@@ -3296,7 +3296,7 @@
    "band": "Sgàile",
    "album": "Onwards to Embrace the Echo",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=246405": {
    "id": "https://www.angrymetalguy.com/?p=246405",
@@ -3339,7 +3339,7 @@
    "band": "Netherwilds",
    "album": "Peasant Rising",
    "rating": 4.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=244988": {
    "id": "https://www.angrymetalguy.com/?p=244988",
@@ -3416,7 +3416,7 @@
    "band": "Firtan",
    "album": "Helios",
    "rating": 4.0,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246214": {
    "id": "https://www.angrymetalguy.com/?p=246214",
@@ -3749,7 +3749,7 @@
    "band": "Rorcal",
    "album": "Mahre",
    "rating": 4.0,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=244629": {
    "id": "https://www.angrymetalguy.com/?p=244629",
@@ -3845,7 +3845,7 @@
    "band": "Hanging Garden",
    "album": "Dream Death",
    "rating": 3.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=244906": {
    "id": "https://www.angrymetalguy.com/?p=244906",
@@ -5790,7 +5790,7 @@
    "band": "Fvneral Fvkk",
    "album": "Indecent Idols",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.nocleansinging.com/?p=272930": {
    "id": "https://www.nocleansinging.com/?p=272930",
@@ -7300,7 +7300,7 @@
    "band": "Dissimulator",
    "album": "Artifice Dissolves",
    "rating": null,
-   "list_hits": 4
+   "list_hits": 5
   },
   "https://toiletovhell.com/?p=134710": {
    "id": "https://toiletovhell.com/?p=134710",
@@ -10064,6 +10064,189 @@
     "ysbrydnos"
    ],
    "watch": []
+  },
+  "https://www.angrymetalguy.com/?p=250484": {
+   "id": "https://www.angrymetalguy.com/?p=250484",
+   "kind": "list",
+   "source": "Angry Metal Guy",
+   "title": "ClarkKent and Killjoy’s Top Ten(ish) of 2026",
+   "link": "https://www.angrymetalguy.com/clarkkent-and-killjoys-top-tenish-of-2026/",
+   "ts": 1798482451.0,
+   "score": 4.8,
+   "why": [
+    "blackened in text (+1)",
+    "heavy metal in text (+0.25)",
+    "doom in text (+0.5)",
+    "compared to Carnation (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Blog Posts",
+    "A Forest of Stars",
+    "Albion",
+    "Angellore",
+    "Anna Fiori",
+    "Antrisch",
+    "Archspire",
+    "Blog Lists",
+    "Bloody Cumshot",
+    "BTS",
+    "Cairiss",
+    "Dymna Lotva",
+    "Electric Brain Electric Shadow",
+    "Electric Sun Defence",
+    "Ethereal Darkness",
+    "Exploring Birdsong",
+    "Fen",
+    "Fires in the Distance",
+    "Flickers from the Fen",
+    "Green Carnation",
+    "Hällas",
+    "Hanging Garden",
+    "Iapetus",
+    "Khemmis",
+    "Konvent",
+    "Kreator",
+    "Lammoth",
+    "Ledmotiv",
+    "Lone Wanderer",
+    "Lovebites",
+    "Major Parkinson",
+    "Mega Colossus",
+    "Melissa Bonny",
+    "Netherwilds",
+    "Oh Hiroshima",
+    "Panopticon",
+    "Pelegrin",
+    "Power Paladin",
+    "Rolling Quartz",
+    "Sgaile",
+    "Shagohod",
+    "Sidewinder",
+    "Tyrannus",
+    "Void of Light"
+   ],
+   "watch": [
+    "Carnation"
+   ]
+  },
+  "https://www.angrymetalguy.com/?p=252999": {
+   "id": "https://www.angrymetalguy.com/?p=252999",
+   "kind": "list",
+   "source": "Angry Metal Guy",
+   "title": "Owlswald and Spicie Forrest’s Top Ten(ish) of 2026",
+   "link": "https://www.angrymetalguy.com/owlswald-and-spicie-forrests-top-tenish-of-2026/",
+   "ts": 1798463209.0,
+   "score": 11.8,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "crossover in text (+1)",
+    "sludge in text (+0.5)",
+    "doom in text (+0.5)",
+    "compared to Firtan (+3)",
+    "compared to Cursebinder (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Blog Posts",
+    "Apogean",
+    "Astral Alchemy",
+    "At the Gates",
+    "Aversio Humanitatis",
+    "Buried",
+    "Cognizance",
+    "Cruel Force",
+    "Cursebinder",
+    "Dissimulator",
+    "Draconian",
+    "Elder",
+    "eleventwelfth",
+    "Ethereal Darkness",
+    "Extol",
+    "Fires in the Distance",
+    "Firtan",
+    "Fvneral Fvkk",
+    "Galvanist",
+    "Gladium Regis",
+    "Hällas",
+    "Hippokrator",
+    "Immolation",
+    "Listurnalia",
+    "Lone Wanderer",
+    "Lynx",
+    "Møl",
+    "Nothingness",
+    "Protest the Hero",
+    "Rorcal",
+    "Sojourner",
+    "Textures",
+    "TodoMal",
+    "Torpor",
+    "Triosphere",
+    "Villagers of Ioannina City",
+    "Zerre"
+   ],
+   "watch": [
+    "Cursebinder",
+    "Firtan"
+   ]
+  },
+  "https://www.nocleansinging.com/?p=275697": {
+   "id": "https://www.nocleansinging.com/?p=275697",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026: A YEAR-END TOP 25 FROM NCS CONTRIBUTOR CHILE",
+   "link": "https://www.nocleansinging.com/2026/12/28/listmania-2026-a-year-end-top-25-from-ncs-contributor-chile/",
+   "ts": 1798474020.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Chile"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275691": {
+   "id": "https://www.nocleansinging.com/?p=275691",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026: POPMATTERS’ LIST OF “THE 20 BEST METAL ALBUMS OF 2026”",
+   "link": "https://www.nocleansinging.com/2026/12/28/listmania-2026-popmatters-list-of-the-20-best-metal-albums-of-2026/",
+   "ts": 1798469712.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "PopMatters"
+   ],
+   "watch": []
+  },
+  "https://www.invisibleoranges.com/?p=65148": {
+   "id": "https://www.invisibleoranges.com/?p=65148",
+   "kind": "track",
+   "source": "Invisible Oranges",
+   "title": "Outre-Tomb Deliver A Late Holiday Gift with “Orbe Noir” (Track Premiere)",
+   "link": "https://www.invisibleoranges.com/a-late-holiday-gift-from-outre-tomb-orbe-noir-track-premiere/",
+   "ts": 1798468320.0,
+   "score": 4.5,
+   "why": [
+    "death metal (+3)",
+    "doom in text (+0.5)",
+    "Dying Victims label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null
   }
  },
  "lists": {
@@ -11394,6 +11577,125 @@
     "ysbrydnos"
    ],
    "ts": 1798407806.0
+  },
+  "https://www.angrymetalguy.com/?p=250484": {
+   "title": "ClarkKent and Killjoy’s Top Ten(ish) of 2026",
+   "source": "Angry Metal Guy",
+   "link": "https://www.angrymetalguy.com/clarkkent-and-killjoys-top-tenish-of-2026/",
+   "score": 4.8,
+   "bands": [
+    "Blog Posts",
+    "A Forest of Stars",
+    "Albion",
+    "Angellore",
+    "Anna Fiori",
+    "Antrisch",
+    "Archspire",
+    "Blog Lists",
+    "Bloody Cumshot",
+    "BTS",
+    "Cairiss",
+    "Dymna Lotva",
+    "Electric Brain Electric Shadow",
+    "Electric Sun Defence",
+    "Ethereal Darkness",
+    "Exploring Birdsong",
+    "Fen",
+    "Fires in the Distance",
+    "Flickers from the Fen",
+    "Green Carnation",
+    "Hällas",
+    "Hanging Garden",
+    "Iapetus",
+    "Khemmis",
+    "Konvent",
+    "Kreator",
+    "Lammoth",
+    "Ledmotiv",
+    "Lone Wanderer",
+    "Lovebites",
+    "Major Parkinson",
+    "Mega Colossus",
+    "Melissa Bonny",
+    "Netherwilds",
+    "Oh Hiroshima",
+    "Panopticon",
+    "Pelegrin",
+    "Power Paladin",
+    "Rolling Quartz",
+    "Sgaile",
+    "Shagohod",
+    "Sidewinder",
+    "Tyrannus",
+    "Void of Light"
+   ],
+   "ts": 1798482451.0
+  },
+  "https://www.angrymetalguy.com/?p=252999": {
+   "title": "Owlswald and Spicie Forrest’s Top Ten(ish) of 2026",
+   "source": "Angry Metal Guy",
+   "link": "https://www.angrymetalguy.com/owlswald-and-spicie-forrests-top-tenish-of-2026/",
+   "score": 11.8,
+   "bands": [
+    "Blog Posts",
+    "Apogean",
+    "Astral Alchemy",
+    "At the Gates",
+    "Aversio Humanitatis",
+    "Buried",
+    "Cognizance",
+    "Cruel Force",
+    "Cursebinder",
+    "Dissimulator",
+    "Draconian",
+    "Elder",
+    "eleventwelfth",
+    "Ethereal Darkness",
+    "Extol",
+    "Fires in the Distance",
+    "Firtan",
+    "Fvneral Fvkk",
+    "Galvanist",
+    "Gladium Regis",
+    "Hällas",
+    "Hippokrator",
+    "Immolation",
+    "Listurnalia",
+    "Lone Wanderer",
+    "Lynx",
+    "Møl",
+    "Nothingness",
+    "Protest the Hero",
+    "Rorcal",
+    "Sojourner",
+    "Textures",
+    "TodoMal",
+    "Torpor",
+    "Triosphere",
+    "Villagers of Ioannina City",
+    "Zerre"
+   ],
+   "ts": 1798463209.0
+  },
+  "https://www.nocleansinging.com/?p=275697": {
+   "title": "LISTMANIA 2026: A YEAR-END TOP 25 FROM NCS CONTRIBUTOR CHILE",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/28/listmania-2026-a-year-end-top-25-from-ncs-contributor-chile/",
+   "score": 0.0,
+   "bands": [
+    "Chile"
+   ],
+   "ts": 1798474020.0
+  },
+  "https://www.nocleansinging.com/?p=275691": {
+   "title": "LISTMANIA 2026: POPMATTERS’ LIST OF “THE 20 BEST METAL ALBUMS OF 2026”",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/28/listmania-2026-popmatters-list-of-the-20-best-metal-albums-of-2026/",
+   "score": 0.0,
+   "bands": [
+    "PopMatters"
+   ],
+   "ts": 1798469712.0
   }
  }
 }
