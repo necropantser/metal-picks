@@ -1272,7 +1272,7 @@
    "band": "Wolves in the Throne Room",
    "album": "Estuary",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=250101": {
    "id": "https://www.angrymetalguy.com/?p=250101",
@@ -1564,7 +1564,7 @@
    "band": "Thy Catafalque",
    "album": "XIII: Sárga Erdő",
    "rating": 3.5,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://www.angrymetalguy.com/?p=249397": {
    "id": "https://www.angrymetalguy.com/?p=249397",
@@ -1697,7 +1697,7 @@
    "band": "Paara",
    "album": "Laulut tulen ja jään",
    "rating": 4.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=249050": {
    "id": "https://www.angrymetalguy.com/?p=249050",
@@ -2251,7 +2251,7 @@
    "band": "Mental Cruelty",
    "album": "Echoes of a Forlorn Land",
    "rating": 4.0,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=247351": {
    "id": "https://www.angrymetalguy.com/?p=247351",
@@ -2812,7 +2812,7 @@
    "band": "Fvneral Fvkk",
    "album": "Indecent Idols",
    "rating": 4.0,
-   "list_hits": 5
+   "list_hits": 6
   },
   "https://www.angrymetalguy.com/?p=246838": {
    "id": "https://www.angrymetalguy.com/?p=246838",
@@ -2949,7 +2949,7 @@
    "band": "Insomnium",
    "album": "Netherworlds",
    "rating": 4.0,
-   "list_hits": 4
+   "list_hits": 5
   },
   "https://www.angrymetalguy.com/?p=246827": {
    "id": "https://www.angrymetalguy.com/?p=246827",
@@ -3085,7 +3085,7 @@
    "band": "Carnation",
    "album": "Symphony in Flesh",
    "rating": 4.0,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246418": {
    "id": "https://www.angrymetalguy.com/?p=246418",
@@ -3257,7 +3257,7 @@
    "band": "Spirit Possession",
    "album": "Cathedral Speech",
    "rating": 3.5,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://www.angrymetalguy.com/?p=245565": {
    "id": "https://www.angrymetalguy.com/?p=245565",
@@ -5790,7 +5790,7 @@
    "band": "Fvneral Fvkk",
    "album": "Indecent Idols",
    "rating": null,
-   "list_hits": 5
+   "list_hits": 6
   },
   "https://www.nocleansinging.com/?p=272930": {
    "id": "https://www.nocleansinging.com/?p=272930",
@@ -6503,7 +6503,7 @@
    "band": "Paara",
    "album": "Kylmään Kylään",
    "rating": null,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.nocleansinging.com/?p=272174": {
    "id": "https://www.nocleansinging.com/?p=272174",
@@ -6934,7 +6934,7 @@
    "band": "Wolves In The Throne Room",
    "album": "Estuary",
    "rating": null,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://yourlastrites.com/?p=61543": {
    "id": "https://yourlastrites.com/?p=61543",
@@ -10475,6 +10475,192 @@
    "band": null,
    "album": null,
    "rating": null
+  },
+  "https://www.angrymetalguy.com/?p=252273": {
+   "id": "https://www.angrymetalguy.com/?p=252273",
+   "kind": "list",
+   "source": "Angry Metal Guy",
+   "title": "Kenstrosity’s Top Ten(ish) of 2026",
+   "link": "https://www.angrymetalguy.com/kenstrositys-top-tenish-of-2026/",
+   "ts": 1798637763.0,
+   "score": 16.0,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "underground in text (+0.5)",
+    "compared to Carnation (+3)",
+    "compared to Dreadnought (+3)",
+    "mentions Hulder (+2)",
+    "compared to Skulld (+3)",
+    "Invictus label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Blog Posts",
+    "Buried",
+    "Carnation",
+    "Defect Designer",
+    "Draconian",
+    "Dreadnought",
+    "Fvneral Fvkk",
+    "Immolation",
+    "Invictus",
+    "Kreator",
+    "Mental Cruelty",
+    "Namu",
+    "Paara",
+    "petrale",
+    "Phasma",
+    "Retained Surgical Instrument",
+    "Saidan",
+    "Silaera",
+    "Skulld",
+    "Thaetas",
+    "The Silver",
+    "Triosphere"
+   ],
+   "watch": [
+    "Carnation",
+    "Dreadnought",
+    "Hulder",
+    "Skulld"
+   ]
+  },
+  "https://www.nocleansinging.com/?p=275894": {
+   "id": "https://www.nocleansinging.com/?p=275894",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  DANIEL BARKASI’S 25 CUTS OF 26!",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-daniel-barkasis-25-cuts-of-26/",
+   "ts": 1798649995.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Daniel Barkasi"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275833": {
+   "id": "https://www.nocleansinging.com/?p=275833",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  DECKARD CAIN’S MALADIES OF THE EAR — 2026",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-deckard-cains-maladies-of-the-ear-2026/",
+   "ts": 1798646281.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "deckard cain"
+   ],
+   "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275836": {
+   "id": "https://www.nocleansinging.com/?p=275836",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM THE GOAT TAVERN",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-a-year-end-list-from-the-goat-tavern/",
+   "ts": 1798642586.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "The Goat Tavern"
+   ],
+   "watch": []
+  },
+  "https://yourlastrites.com/?p=62160": {
+   "id": "https://yourlastrites.com/?p=62160",
+   "kind": "list",
+   "source": "Last Rites",
+   "title": "Best Of 2026: Chris C. – Making Room For The Old And New Alike",
+   "link": "https://yourlastrites.com/2026/12/30/best-of-2026-chris-c-making-room-for-the-old-and-new-alike/",
+   "ts": 1798628415.0,
+   "score": 7.5,
+   "why": [
+    "death metal in text (+1.5)",
+    "thrash in text (+0.75)",
+    "heavy metal in text (+0.25)",
+    "doom in text (+0.5)",
+    "demo in text (+0.5)",
+    "compared to Ruins of Beverast (+3)",
+    "Profound Lore label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "A Forest of the Stars",
+    "Advent Horizon",
+    "Black Hurst",
+    "Dead Kosmonaut",
+    "Dimhav",
+    "Dungeon Serpent",
+    "Egregore",
+    "Epitaphe",
+    "Fake Dust",
+    "Fluisteraars",
+    "Funebrarum",
+    "Insomnium",
+    "Ironflame",
+    "Mastodon",
+    "Russian Circles",
+    "Spirit Possession",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Triosphere",
+    "Wolves In The Throne Room"
+   ],
+   "watch": [
+    "Ruins of Beverast"
+   ]
+  },
+  "https://ninecircles.co/?p=138221": {
+   "id": "https://ninecircles.co/?p=138221",
+   "kind": "list",
+   "source": "Nine Circles",
+   "title": "Best of 2026: Ian’s Honorable Mentions",
+   "link": "https://ninecircles.co/2026/12/30/best-of-2026-ians-honorable-mentions/",
+   "ts": 1798658572.0,
+   "score": 6.2,
+   "why": [
+    "black metal in text (+1.5)",
+    "death metal in text (+1.5)",
+    "dissonant in text (+0.5)",
+    "hardcore in text (+1)",
+    "grind in text (+0.75)",
+    "20 Buck Spin label (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Columns",
+    "aenigmatum",
+    "agonanist",
+    "album review",
+    "archspire",
+    "blackbraid",
+    "EOY",
+    "frozen soul",
+    "mastodon",
+    "night of the vampire",
+    "portrayal of guilt",
+    "russian circles",
+    "stormkeep"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -12061,6 +12247,118 @@
     "Warning"
    ],
    "ts": 1798556594.0
+  },
+  "https://www.angrymetalguy.com/?p=252273": {
+   "title": "Kenstrosity’s Top Ten(ish) of 2026",
+   "source": "Angry Metal Guy",
+   "link": "https://www.angrymetalguy.com/kenstrositys-top-tenish-of-2026/",
+   "score": 16.0,
+   "bands": [
+    "Blog Posts",
+    "Buried",
+    "Carnation",
+    "Defect Designer",
+    "Draconian",
+    "Dreadnought",
+    "Fvneral Fvkk",
+    "Immolation",
+    "Invictus",
+    "Kreator",
+    "Mental Cruelty",
+    "Namu",
+    "Paara",
+    "petrale",
+    "Phasma",
+    "Retained Surgical Instrument",
+    "Saidan",
+    "Silaera",
+    "Skulld",
+    "Thaetas",
+    "The Silver",
+    "Triosphere"
+   ],
+   "ts": 1798637763.0
+  },
+  "https://www.nocleansinging.com/?p=275894": {
+   "title": "LISTMANIA 2026:  DANIEL BARKASI’S 25 CUTS OF 26!",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-daniel-barkasis-25-cuts-of-26/",
+   "score": 0.0,
+   "bands": [
+    "Daniel Barkasi"
+   ],
+   "ts": 1798649995.0
+  },
+  "https://www.nocleansinging.com/?p=275833": {
+   "title": "LISTMANIA 2026:  DECKARD CAIN’S MALADIES OF THE EAR — 2026",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-deckard-cains-maladies-of-the-ear-2026/",
+   "score": 0.0,
+   "bands": [
+    "deckard cain"
+   ],
+   "ts": 1798646281.0
+  },
+  "https://www.nocleansinging.com/?p=275836": {
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM THE GOAT TAVERN",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/30/listmania-2026-a-year-end-list-from-the-goat-tavern/",
+   "score": 0.0,
+   "bands": [
+    "The Goat Tavern"
+   ],
+   "ts": 1798642586.0
+  },
+  "https://yourlastrites.com/?p=62160": {
+   "title": "Best Of 2026: Chris C. – Making Room For The Old And New Alike",
+   "source": "Last Rites",
+   "link": "https://yourlastrites.com/2026/12/30/best-of-2026-chris-c-making-room-for-the-old-and-new-alike/",
+   "score": 7.5,
+   "bands": [
+    "A Forest of the Stars",
+    "Advent Horizon",
+    "Black Hurst",
+    "Dead Kosmonaut",
+    "Dimhav",
+    "Dungeon Serpent",
+    "Egregore",
+    "Epitaphe",
+    "Fake Dust",
+    "Fluisteraars",
+    "Funebrarum",
+    "Insomnium",
+    "Ironflame",
+    "Mastodon",
+    "Russian Circles",
+    "Spirit Possession",
+    "The Ruins of Beverast",
+    "Thy Catafalque",
+    "Triosphere",
+    "Wolves In The Throne Room"
+   ],
+   "ts": 1798628415.0
+  },
+  "https://ninecircles.co/?p=138221": {
+   "title": "Best of 2026: Ian’s Honorable Mentions",
+   "source": "Nine Circles",
+   "link": "https://ninecircles.co/2026/12/30/best-of-2026-ians-honorable-mentions/",
+   "score": 6.2,
+   "bands": [
+    "Columns",
+    "aenigmatum",
+    "agonanist",
+    "album review",
+    "archspire",
+    "blackbraid",
+    "EOY",
+    "frozen soul",
+    "mastodon",
+    "night of the vampire",
+    "portrayal of guilt",
+    "russian circles",
+    "stormkeep"
+   ],
+   "ts": 1798658572.0
   }
  }
 }
