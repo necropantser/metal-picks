@@ -1564,7 +1564,7 @@
    "band": "Thy Catafalque",
    "album": "XIII: Sárga Erdő",
    "rating": 3.5,
-   "list_hits": 4
+   "list_hits": 5
   },
   "https://www.angrymetalguy.com/?p=249397": {
    "id": "https://www.angrymetalguy.com/?p=249397",
@@ -2654,7 +2654,7 @@
    "band": "Soliloquium",
    "album": "Upheaval",
    "rating": 3.5,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=246799": {
    "id": "https://www.angrymetalguy.com/?p=246799",
@@ -2949,7 +2949,7 @@
    "band": "Insomnium",
    "album": "Netherworlds",
    "rating": 4.0,
-   "list_hits": 5
+   "list_hits": 6
   },
   "https://www.angrymetalguy.com/?p=246827": {
    "id": "https://www.angrymetalguy.com/?p=246827",
@@ -2967,7 +2967,7 @@
    "band": "Shores of Null",
    "album": "Homesick",
    "rating": 3.5,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=246654": {
    "id": "https://www.angrymetalguy.com/?p=246654",
@@ -3394,7 +3394,7 @@
    "band": "Hippotraktor",
    "album": "Annihilist",
    "rating": 4.0,
-   "list_hits": 0
+   "list_hits": 1
   },
   "https://www.angrymetalguy.com/?p=245742": {
    "id": "https://www.angrymetalguy.com/?p=245742",
@@ -3555,7 +3555,7 @@
    "band": "The Ocean",
    "album": "Solaris",
    "rating": 3.0,
-   "list_hits": 3
+   "list_hits": 4
   },
   "https://www.angrymetalguy.com/?p=245286": {
    "id": "https://www.angrymetalguy.com/?p=245286",
@@ -3845,7 +3845,7 @@
    "band": "Hanging Garden",
    "album": "Dream Death",
    "rating": 3.5,
-   "list_hits": 2
+   "list_hits": 3
   },
   "https://www.angrymetalguy.com/?p=244906": {
    "id": "https://www.angrymetalguy.com/?p=244906",
@@ -10661,6 +10661,68 @@
     "stormkeep"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275908": {
+   "id": "https://www.nocleansinging.com/?p=275908",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "SEEN AND HEARD ON THE LAST DAY OF THE YEAR",
+   "link": "https://www.nocleansinging.com/2026/12/31/seen-and-heard-on-the-last-day-of-the-year/",
+   "ts": 1798739306.0,
+   "score": 0.0,
+   "why": [],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Doomas",
+    "LSD During War",
+    "The Great Sea",
+    "Unflesh"
+   ],
+   "watch": []
+  },
+  "https://ninecircles.co/?p=138240": {
+   "id": "https://ninecircles.co/?p=138240",
+   "kind": "list",
+   "source": "Nine Circles",
+   "title": "Best of 2026: Scholar of the First Sin  Hera’s List",
+   "link": "https://ninecircles.co/2026/12/31/best-of-2026-scholar-of-the-first-sin-heras-list/",
+   "ts": 1798743600.0,
+   "score": 4.0,
+   "why": [
+    "black metal in text (+1.5)",
+    "blackened in text (+1)",
+    "death-doom in text (+1)",
+    "doom in text (+0.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Columns",
+    "blindead 23",
+    "conjuring",
+    "defect designer",
+    "dir en grey",
+    "hanging garden",
+    "hippotraktor",
+    "hrob",
+    "ikinä",
+    "insomnium",
+    "judovarnis",
+    "locus noir",
+    "loneshore",
+    "moonspell",
+    "myrath",
+    "nostalghia",
+    "playgrounded",
+    "shores of null",
+    "soliloquium",
+    "the ocean",
+    "thy catafalque"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -12359,6 +12421,49 @@
     "stormkeep"
    ],
    "ts": 1798658572.0
+  },
+  "https://www.nocleansinging.com/?p=275908": {
+   "title": "SEEN AND HEARD ON THE LAST DAY OF THE YEAR",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2026/12/31/seen-and-heard-on-the-last-day-of-the-year/",
+   "score": 0.0,
+   "bands": [
+    "Doomas",
+    "LSD During War",
+    "The Great Sea",
+    "Unflesh"
+   ],
+   "ts": 1798739306.0
+  },
+  "https://ninecircles.co/?p=138240": {
+   "title": "Best of 2026: Scholar of the First Sin  Hera’s List",
+   "source": "Nine Circles",
+   "link": "https://ninecircles.co/2026/12/31/best-of-2026-scholar-of-the-first-sin-heras-list/",
+   "score": 4.0,
+   "bands": [
+    "Columns",
+    "blindead 23",
+    "conjuring",
+    "defect designer",
+    "dir en grey",
+    "hanging garden",
+    "hippotraktor",
+    "hrob",
+    "ikinä",
+    "insomnium",
+    "judovarnis",
+    "locus noir",
+    "loneshore",
+    "moonspell",
+    "myrath",
+    "nostalghia",
+    "playgrounded",
+    "shores of null",
+    "soliloquium",
+    "the ocean",
+    "thy catafalque"
+   ],
+   "ts": 1798743600.0
   }
  }
 }
