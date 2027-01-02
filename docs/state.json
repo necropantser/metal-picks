@@ -1982,7 +1982,7 @@
    "band": "Dream Unending",
    "album": "Certain Uncertainties",
    "rating": 3.0,
-   "list_hits": 1
+   "list_hits": 2
   },
   "https://www.angrymetalguy.com/?p=248617": {
    "id": "https://www.angrymetalguy.com/?p=248617",
@@ -10723,6 +10723,82 @@
     "thy catafalque"
    ],
    "watch": []
+  },
+  "https://www.nocleansinging.com/?p=275951": {
+   "id": "https://www.nocleansinging.com/?p=275951",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "SEEN AND HEARD ON THE FIRST DAY OF THE YEAR",
+   "link": "https://www.nocleansinging.com/2027/01/01/seen-and-heard-on-the-first-day-of-the-year/",
+   "ts": 1798823797.0,
+   "score": 3.0,
+   "why": [
+    "compared to Profanation (+3)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "SHORT BUT SWEET",
+    "Blasphemous Profanation",
+    "Culture Spy",
+    "Descension",
+    "Violent Testimony"
+   ],
+   "watch": [
+    "Profanation"
+   ]
+  },
+  "https://www.nocleansinging.com/?p=275820": {
+   "id": "https://www.nocleansinging.com/?p=275820",
+   "kind": "list",
+   "source": "No Clean Singing",
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM JOHAN HULDTGREN (OBITUS)",
+   "link": "https://www.nocleansinging.com/2027/01/01/listmania-2026-a-year-end-list-from-johan-huldtgren-obitus/",
+   "ts": 1798816048.0,
+   "score": 1.5,
+   "why": [
+    "black metal in text (+1.5)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Johan Huldtgren",
+    "Obitus"
+   ],
+   "watch": []
+  },
+  "https://ninecircles.co/?p=138262": {
+   "id": "https://ninecircles.co/?p=138262",
+   "kind": "list",
+   "source": "Nine Circles",
+   "title": "Best of 2026: Ian’s Medium Heavy Picks",
+   "link": "https://ninecircles.co/2027/01/01/best-of-2026-ians-medium-heavy-picks/",
+   "ts": 1798819200.0,
+   "score": 2.5,
+   "why": [
+    "black metal in text (+1.5)",
+    "hardcore in text (+1)"
+   ],
+   "band": null,
+   "album": null,
+   "rating": null,
+   "bands": [
+    "Columns",
+    "a wilhelm scream",
+    "chat pile",
+    "dream unending",
+    "dreamwell",
+    "elder",
+    "EOY",
+    "genghis tron",
+    "iron reagan",
+    "lantôs",
+    "seahaven",
+    "social distortion"
+   ],
+   "watch": []
   }
  },
  "lists": {
@@ -12464,6 +12540,52 @@
     "thy catafalque"
    ],
    "ts": 1798743600.0
+  },
+  "https://www.nocleansinging.com/?p=275951": {
+   "title": "SEEN AND HEARD ON THE FIRST DAY OF THE YEAR",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2027/01/01/seen-and-heard-on-the-first-day-of-the-year/",
+   "score": 3.0,
+   "bands": [
+    "SHORT BUT SWEET",
+    "Blasphemous Profanation",
+    "Culture Spy",
+    "Descension",
+    "Violent Testimony"
+   ],
+   "ts": 1798823797.0
+  },
+  "https://www.nocleansinging.com/?p=275820": {
+   "title": "LISTMANIA 2026:  A YEAR-END LIST FROM JOHAN HULDTGREN (OBITUS)",
+   "source": "No Clean Singing",
+   "link": "https://www.nocleansinging.com/2027/01/01/listmania-2026-a-year-end-list-from-johan-huldtgren-obitus/",
+   "score": 1.5,
+   "bands": [
+    "Johan Huldtgren",
+    "Obitus"
+   ],
+   "ts": 1798816048.0
+  },
+  "https://ninecircles.co/?p=138262": {
+   "title": "Best of 2026: Ian’s Medium Heavy Picks",
+   "source": "Nine Circles",
+   "link": "https://ninecircles.co/2027/01/01/best-of-2026-ians-medium-heavy-picks/",
+   "score": 2.5,
+   "bands": [
+    "Columns",
+    "a wilhelm scream",
+    "chat pile",
+    "dream unending",
+    "dreamwell",
+    "elder",
+    "EOY",
+    "genghis tron",
+    "iron reagan",
+    "lantôs",
+    "seahaven",
+    "social distortion"
+   ],
+   "ts": 1798819200.0
   }
  }
 }
